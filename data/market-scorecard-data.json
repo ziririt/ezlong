@@ -1,6 +1,67 @@
 {
   "entries": [
     {
+      "id": "2026-11-29-07:00",
+      "timestamp_kst": "2026-11-29(일) 07:00 KST",
+      "key_event": {
+        "name": "고용보고서 발표 대기",
+        "name_en": "Anticipation for Jobs Report",
+        "time": "12월 4일(금) 08:30 ET",
+        "why": "향후 Fed 통화정책 방향, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
+        "why_en": "Future Fed policy direction, increased market volatility (Dec 4 (Fri) 08:30 ET)"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "국채금리 상승 압력으로 부정 우위",
+      "summary_en": "Negative bias on Treasury Yields Upward Pressure",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 55,
+          "name": "국채금리 상승 압력",
+          "name_en": "Treasury Yields Upward Pressure",
+          "desc": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담",
+          "desc_en": "US 10-year Treasury yield at 4.94% (+1.82%), 30-year at 5.32% (+1.72%): discount rate burden on growth stocks",
+          "category": "rates_treasury"
+        },
+        {
+          "score": 45,
+          "name": "PCE 물가 상승 지속",
+          "name_en": "Continued PCE Inflation Rise",
+          "desc": "근원 PCE 물가 3.26%, PCE 물가 3.84% 상승: Fed 긴축 기조 유지 우려",
+          "desc_en": "Core PCE inflation at 3.26%, PCE inflation at 3.84%: concerns about sustained Fed hawkish stance",
+          "category": "macro_data"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "지수는 상승: 재료 판정과 반대",
+          "name_en": "Indexes rose, against the read of the drivers",
+          "desc": "QQQ 정규장 +2.69%, SPY 정규장 +1.62%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
+          "desc_en": "QQQ regular session +2.69%; SPY regular session +1.62%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
+          "category": "other"
+        },
+        {
+          "name": "달러 강세 지속",
+          "name_en": "Continued Dollar Strength",
+          "desc": "달러인덱스 DXY 104.01(+0.33%) 상승: 미국 수출 기업 실적 및 신흥국 자금 유출 우려",
+          "desc_en": "Dollar Index DXY rose to 104.01 (+0.33%): concerns for US export company earnings and emerging market capital outflow",
+          "category": "dollar_fx"
+        }
+      ],
+      "one_sided": {
+        "empty": "positive",
+        "why": "direction",
+        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
+        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
+        "floor": 0
+      },
+      "price_check": {
+        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +2.69%, SPY 정규장 +1.62%). 지수를 움직인 원인은 확인되지 않았습니다.",
+        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +2.69%; SPY regular session +1.62%). No cause for the index move was identified."
+      }
+    },
+    {
       "id": "2026-11-28-23:20",
       "timestamp_kst": "2026-11-28(토) 23:20 KST",
       "key_event": {
@@ -578,43 +639,8 @@
         "watch": "- 국채금리 추이: 미 10년 및 30년 국채금리의 추가적인 상승 또는 하락 여부가 시장 전반의 투자 심리에 미치는 영향을 지속적으로 확인.\n- 유가 변동성: WTI 원유 가격의 추가 상승 여부와 OPEC+ 회담 결과에 따른 시장 반응을 주시. 유가 상승이 인플레이션 압력을 더욱 가중시킬지, 에너지 섹터의 기대감을 이어갈지 확인."
       },
       "report_at": "2026-11-27(금) 18:20 KST"
-    },
-    {
-      "id": "2026-11-27-11:50",
-      "timestamp_kst": "2026-11-27(금) 11:50 KST",
-      "key_event": {
-        "name": "추수감사절 휴장 지속",
-        "name_en": "Thanksgiving Holiday Closure Continues",
-        "time": "2026년 11월 26일(목) 뉴욕(ET)",
-        "why": "미국 주식시장 휴장, 거래량 감소 및 변동성 제한",
-        "why_en": "US stock market closed, reduced trading volume and limited volatility"
-      },
-      "positive_total": 0,
-      "negative_total": 100,
-      "summary": "추수감사절 휴장 지속으로 시장 거래 없음",
-      "summary_en": "No market activity due to continued Thanksgiving holiday closure",
-      "positive_factors": [],
-      "negative_factors": [
-        {
-          "score": 100,
-          "name": "추수감사절 휴장",
-          "name_en": "Thanksgiving Holiday Closure",
-          "desc": "미국 주식시장 휴장으로 거래량 감소 및 변동성 제한",
-          "desc_en": "US stock market closed, leading to reduced trading volume and limited volatility",
-          "category": "other"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "미 국채금리 수준",
-          "name_en": "US Treasury Yields",
-          "desc": "금리는 성장주 할인율을 좌우하는 핵심 변수. 11월25일(수, 뉴욕) 미10년 4.85%(-1.14%) · 미30년 5.24%(-1.08%). 움직임이 작아 방향 판단은 유보",
-          "desc_en": "Yields drive growth-stock discount rates. Today 미10년 4.85%(-1.14%) · 미30년 5.24%(-1.08%). Move too small to call: on hold",
-          "category": "rates_treasury"
-        }
-      ]
     }
   ],
-  "updated_at": "2026-11-28T14:21:43Z",
+  "updated_at": "2026-11-28T22:02:33Z",
   "max_entries": 10
 }
