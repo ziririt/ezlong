@@ -1,6 +1,82 @@
 {
   "entries": [
     {
+      "id": "2026-11-29-21:50",
+      "timestamp_kst": "2026-11-29(일) 21:50 KST",
+      "key_event": {
+        "name": "고용보고서 발표 대기",
+        "name_en": "Anticipation of Jobs Report",
+        "time": "12월 4일(금) 08:30 ET",
+        "why": "향후 Fed 통화정책 방향, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
+        "why_en": "Future Fed policy direction, increased market volatility (Dec 4 (Fri) 08:30 ET)"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "미 국채금리 상승 압력으로 부정 우위, 고용보고서 발표 대기",
+      "summary_en": "Negative sentiment prevails due to rising US Treasury yields, awaiting jobs report",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 45,
+          "name": "미 국채금리 상승 압력",
+          "name_en": "Upward Pressure on US Treasury Yields",
+          "desc": "미10년 국채금리 4.94%(+1.82%) 상승, 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담 지속",
+          "desc_en": "US 10-year Treasury yield rose to 4.94% (+1.82%), 30-year yield to 5.32% (+1.72%): continued pressure on growth stock valuations",
+          "category": "rates_treasury"
+        },
+        {
+          "score": 30,
+          "name": "AI 섹터 밸류에이션 경계",
+          "name_en": "AI Sector Valuation Caution",
+          "desc": "일부 전문가, AI 관련 기업 밸류에이션에 대한 경계 지속: Nvidia 등 주요 AI 관련주에 대한 상반된 시각",
+          "desc_en": "Some experts maintain caution on AI-related company valuations: mixed views on key AI stocks like Nvidia",
+          "category": "ai_tech_valuation"
+        },
+        {
+          "score": 25,
+          "name": "달러 강세 지속",
+          "name_en": "Continued Dollar Strength",
+          "desc": "달러인덱스 DXY 104.03(+0.35%) 상승: 수출 기업 실적 및 신흥국 자금 유출 우려",
+          "desc_en": "Dollar Index DXY rose to 104.03 (+0.35%): concerns over export company earnings and emerging market capital outflow",
+          "category": "dollar_fx"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "지수는 상승: 재료 판정과 반대",
+          "name_en": "Indexes rose, against the read of the drivers",
+          "desc": "QQQ 정규장 +2.69%, SPY 정규장 +1.62%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
+          "desc_en": "QQQ regular session +2.69%; SPY regular session +1.62%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
+          "category": "other"
+        },
+        {
+          "name": "고용보고서 발표 대기",
+          "name_en": "Anticipation of Jobs Report",
+          "desc": "12월 4일(금) 08:30 ET 발표될 고용보고서에 대한 기대와 불확실성 공존: Fed 통화정책 방향에 주요 영향",
+          "desc_en": "Mixed expectations and uncertainty surrounding the jobs report to be released on Dec 4 (Fri) 08:30 ET: significant impact on Fed monetary policy direction",
+          "category": "macro_data"
+        },
+        {
+          "name": "WTI 유가 하락",
+          "name_en": "WTI Oil Price Decline",
+          "desc": "WTI 원유 83.08(-0.72%) 하락: 인플레이션 완화 기대와 글로벌 수요 둔화 우려 상존",
+          "desc_en": "WTI crude oil declined to 83.08 (-0.72%): lingering expectations of inflation easing alongside concerns of global demand slowdown",
+          "category": "oil_energy"
+        }
+      ],
+      "one_sided": {
+        "empty": "positive",
+        "why": "direction",
+        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
+        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
+        "floor": 0
+      },
+      "price_check": {
+        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +2.69%, SPY 정규장 +1.62%). 지수를 움직인 원인은 확인되지 않았습니다.",
+        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +2.69%; SPY regular session +1.62%). No cause for the index move was identified."
+      }
+    },
+    {
       "id": "2026-11-29-18:20",
       "timestamp_kst": "2026-11-29(일) 18:20 KST",
       "key_event": {
@@ -595,68 +671,8 @@
         "watch": "- 미 국채금리 추이: 미 10년 및 30년 국채금리의 추가적인 상승 여부가 성장주 전반의 투자 심리에 지속적인 영향을 미칠 것으로 예상.\n- 달러인덱스 추이: 달러인덱스(DXY)의 움직임이 미국 수출 기업 실적 및 글로벌 자금 흐름에 미치는 영향을 주시."
       },
       "report_at": "2026-11-28(토) 08:20 KST"
-    },
-    {
-      "id": "2026-11-28-07:01",
-      "timestamp_kst": "2026-11-28(토) 07:01 KST",
-      "key_event": {
-        "name": "기술주 정규장 강세 지속",
-        "name_en": "Tech Stocks Maintain Strength",
-        "time": "11월 27일 정규장 마감 기준",
-        "why": "AI 섹터 반등, 시장 심리 개선, 지수 상승 견인",
-        "why_en": "AI sector rebound, improved market sentiment, driving index gains"
-      },
-      "positive_total": 70,
-      "negative_total": 30,
-      "summary": "기술주 정규장 강세 지속으로 긍정 우위, AI 섹터 회복세 뚜렷",
-      "summary_en": "Positive outlook prevails with continued tech stock strength, clear AI sector recovery",
-      "positive_factors": [
-        {
-          "score": 40,
-          "name": "AI 섹터 회복세",
-          "name_en": "AI Sector Recovery",
-          "desc": "정규장 SOXX +4.76%, QQQ +2.69% 등 AI 및 기술주 전반 강세",
-          "desc_en": "SOXX +4.76%, QQQ +2.69% in regular trading, broad strength in AI and tech stocks",
-          "category": "ai_tech_valuation"
-        },
-        {
-          "score": 30,
-          "name": "시장 심리 개선",
-          "name_en": "Improved Market Sentiment",
-          "desc": "VIX 공포지수 23.81(-11.16%) 하락, 위험 선호 심리 회복",
-          "desc_en": "VIX fear index down to 23.81 (-11.16%), risk appetite returning",
-          "category": "vix_risk_sentiment"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 20,
-          "name": "높은 국채금리 수준",
-          "name_en": "Elevated Treasury Yields",
-          "desc": "미10년 국채금리 4.94%(+1.82%) 상승, 성장주 할인율 압박 지속",
-          "desc_en": "US 10-year Treasury yield rose to 4.94% (+1.82%), continued pressure on growth stock valuations",
-          "category": "rates_treasury"
-        },
-        {
-          "score": 10,
-          "name": "달러 강세 지속",
-          "name_en": "Continued Dollar Strength",
-          "desc": "달러인덱스 DXY 104.01(+0.33%) 상승, 수출 기업 실적에 부담",
-          "desc_en": "Dollar Index DXY rose to 104.01 (+0.33%), burdening export-oriented companies",
-          "category": "dollar_fx"
-        }
-      ],
-      "mixed_factors": [],
-      "report": {
-        "overview": "- 시장 총평: 기술주 중심의 정규장 강세가 지속되며 긍정적인 시장 분위기 형성, AI 섹터의 뚜렷한 회복세가 지수 상승을 견인.\n- 긍정적 요인: AI 및 기술주 전반의 강세와 위험 선호 심리 회복이 시장을 지지.\n- 부정적 요인: 높은 국채금리 수준과 달러 강세 지속이 성장주 및 수출 기업에 부담으로 작용.\n- 지수 동향: S&P 500 지수가 19개월 만에 최고의 한 주를 기록하는 등 주요 지수 상승 마감.",
-        "positive": "- AI 섹터 회복세: 정규장에서 SOXX가 4.76%, QQQ가 2.69% 상승하며 AI 및 기술주 전반의 강세 시현.\n- 시장 심리 개선: VIX 공포지수가 11.16% 하락한 23.81을 기록하며 위험 선호 심리 회복. 이는 블랙프라이데이 이후 미국 증시가 상승세를 보이며 S&P 500, 나스닥, 다우존스 모두 랠리를 펼친 것과 맥락을 같이함.",
-        "negative": "- 높은 국채금리 수준: 미10년 국채금리가 4.94%(+1.82%) 상승한 4.94%를 기록하며 성장주 할인율에 지속적인 압박. 이는 기술주 중심의 시장 강세에도 불구하고 장기적인 성장주 투자 매력을 저해하는 요인으로 작용.\n- 달러 강세 지속: 달러인덱스(DXY)가 0.33% 상승한 104.01을 기록하며 달러 강세 지속. 이는 미국 수출 기업의 실적에 부정적인 영향을 미칠 수 있으며, 일부 기술 기업의 해외 매출에도 부담으로 작용 가능성 잔존.",
-        "mixed": "",
-        "watch": "- 국채금리 추이: 미10년 국채금리의 추가 상승 여부 확인 (향후 12시간 내 실시간 추이).\n- 달러인덱스(DXY) 추이: 달러 강세 지속 여부 및 변화 확인 (향후 12시간 내 실시간 추이).\n- VIX 공포지수 추이: 시장의 위험 선호 심리 지속 여부 확인 (향후 12시간 내 실시간 추이)."
-      },
-      "report_at": "2026-11-28(토) 07:01 KST"
     }
   ],
-  "updated_at": "2026-11-29T09:21:53Z",
+  "updated_at": "2026-11-29T12:52:19Z",
   "max_entries": 10
 }
