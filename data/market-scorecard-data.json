@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "2026-11-29-11:50",
+      "timestamp_kst": "2026-11-29(일) 11:50 KST",
+      "key_event": {
+        "name": "고용보고서 발표 대기",
+        "name_en": "Anticipation for Jobs Report",
+        "time": "12월 4일(금) 08:30 ET",
+        "why": "향후 Fed 통화정책 방향, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
+        "why_en": "Future Fed policy direction, increased market volatility (Dec 4 (Fri) 08:30 ET)"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "고용보고서 발표 대기 속 국채금리 상승 압력으로 부정 우위 지속",
+      "summary_en": "Negative sentiment persists due to rising Treasury yields amid jobs report anticipation",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 65,
+          "name": "미 국채금리 상승",
+          "name_en": "US Treasury Yields Rise",
+          "desc": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승",
+          "desc_en": "US 10-year Treasury yield 4.94%(+1.82%), 30-year yield 5.32%(+1.72%) increase",
+          "category": "rates_treasury"
+        },
+        {
+          "score": 35,
+          "name": "달러 강세 지속",
+          "name_en": "Dollar Strength Continues",
+          "desc": "달러인덱스 DXY 104.01(+0.33%)로 강세 지속",
+          "desc_en": "DXY dollar index at 104.01(+0.33%), maintaining strength",
+          "category": "dollar_fx"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "지수는 상승: 재료 판정과 반대",
+          "name_en": "Indexes rose, against the read of the drivers",
+          "desc": "QQQ 정규장 +2.69%, SPY 정규장 +1.62%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
+          "desc_en": "QQQ regular session +2.69%; SPY regular session +1.62%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
+          "category": "other"
+        },
+        {
+          "name": "고용보고서 발표 대기",
+          "name_en": "Anticipation for Jobs Report",
+          "desc": "12월 4일(금) 08:30 ET 발표를 앞두고 관망세, 향후 Fed 정책 방향 불확실성",
+          "desc_en": "Market awaits jobs report on Dec 4 (Fri) 08:30 ET, uncertainty over future Fed policy",
+          "category": "macro_data"
+        },
+        {
+          "name": "일부 경고 신호",
+          "name_en": "Some Warning Signals",
+          "desc": "S&P 500이 2022년 약세장 이후 최저 수준 기록, 역사적 관점에서 매수 기회와 경고 혼재",
+          "desc_en": "S&P 500 recently fell to its lowest since 2022 bear market, mixed signals on buying opportunity vs. caution from historical perspective",
+          "category": "other"
+        }
+      ],
+      "one_sided": {
+        "empty": "positive",
+        "why": "direction",
+        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
+        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
+        "floor": 0
+      },
+      "price_check": {
+        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +2.69%, SPY 정규장 +1.62%). 지수를 움직인 원인은 확인되지 않았습니다.",
+        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +2.69%; SPY regular session +1.62%). No cause for the index move was identified."
+      }
+    },
+    {
       "id": "2026-11-29-08:20",
       "timestamp_kst": "2026-11-29(일) 08:20 KST",
       "key_event": {
@@ -579,76 +647,8 @@
         "watch": "- 미 국채금리 추이: 미10년 국채금리 4.91%(+1.20%) 수준 유지 또는 추가 상승 여부 확인.\n- 유가 변동성: WTI 유가 84.42달러 수준 유지 또는 OPEC+ 회담 결과에 따른 추가 변동성 확인."
       },
       "report_at": "2026-11-27(금) 23:20 KST"
-    },
-    {
-      "id": "2026-11-27-21:51",
-      "timestamp_kst": "2026-11-27(금) 21:51 KST",
-      "key_event": {
-        "name": "PCE 물가 상승 지속",
-        "name_en": "Persistent PCE Inflation",
-        "time": "2026년 10월 데이터",
-        "why": "연준 목표 상회, 금리 인하 기대 약화, 시장 불확실성 증대",
-        "why_en": "Exceeds Fed target, weakens rate cut expectations, increases market uncertainty"
-      },
-      "positive_total": 35,
-      "negative_total": 65,
-      "summary": "PCE 물가 상승 지속으로 부정 우위, AI 섹터 일부 회복",
-      "summary_en": "Negative bias due to persistent PCE inflation, partial recovery in AI sector",
-      "positive_factors": [
-        {
-          "score": 20,
-          "name": "기술주 프리마켓 회복 기대",
-          "name_en": "Anticipated Tech Pre-market Recovery",
-          "desc": "블랙프라이데이 세션 앞두고 S&P 500 선물 7,300 돌파, AI 관련주 회복 신호 포착",
-          "desc_en": "S&P 500 futures top 7,300 ahead of Black Friday session, signaling AI stock recovery",
-          "category": "ai_tech_valuation"
-        },
-        {
-          "score": 15,
-          "name": "일부 빅테크 매수세 유입",
-          "name_en": "Inflow of Buying into Select Big Tech",
-          "desc": "INVESCO QQQ Trust 및 iShares ETF의 애플, 마이크로소프트 추가 매수 포착",
-          "desc_en": "INVESCO QQQ Trust and iShares ETFs observed buying additional Apple and Microsoft shares",
-          "category": "company_specific"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 45,
-          "name": "PCE 물가 상승 지속",
-          "name_en": "Persistent PCE Inflation",
-          "desc": "근원 PCE 3.26%, PCE 3.84%로 연준 목표 상회: 금리 인하 기대 약화",
-          "desc_en": "Core PCE 3.26%, PCE 3.84% exceed Fed target: weakening rate cut expectations",
-          "category": "macro_data"
-        },
-        {
-          "score": 20,
-          "name": "사이버 보안 리스크 부각",
-          "name_en": "Cybersecurity Risk Highlighted",
-          "desc": "미 공군 클라우드 플랫폼 해킹 소식: 마이크로소프트, 아마존, 오라클, 알파벳 관련",
-          "desc_en": "US Air Force cloud platform hacked: involving Microsoft, Amazon, Oracle, Alphabet",
-          "category": "other"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "WTI 유가 상승 및 OPEC+ 회담",
-          "name_en": "WTI Oil Price Rise and OPEC+ Meeting",
-          "desc": "WTI 유가 85.05달러(+1.64%) 상승: 인플레이션 압력 우려와 에너지 섹터 긍정적 영향 혼재",
-          "desc_en": "WTI crude oil price rises to $85.05 (+1.64%): mixed impact of inflation pressure concerns and positive for energy sector",
-          "category": "oil_energy"
-        }
-      ],
-      "report": {
-        "overview": "- 시장 총점: PCE 물가 상승 지속으로 부정적 우위가 뚜렷한 가운데, AI 섹터 일부 회복세가 나타나는 혼조세.\n- 핵심 이슈: 근원 PCE 및 PCE 물가 상승률이 연준 목표치를 상회하며 금리 인하 기대감이 약화되고 시장 불확실성 증대.\n- 긍정 요인: 블랙프라이데이 세션을 앞두고 기술주 프리마켓 회복 기대감과 일부 빅테크 종목에 대한 매수세 유입.\n- 부정 요인: PCE 물가 상승 지속에 따른 금리 인하 기대 약화와 미 공군 클라우드 플랫폼 해킹 소식으로 인한 사이버 보안 리스크 부각.",
-        "positive": "- 기술주 프리마켓 회복 기대: 블랙프라이데이 세션을 앞두고 S&P 500 선물 지수가 7,300을 돌파하며 기술주 전반의 회복 기대감 형성. AI 관련주에서도 회복 신호가 포착되는 상황.\n- 일부 빅테크 매수세 유입: INVESCO QQQ Trust 및 iShares ETF에서 애플과 마이크로소프트에 대한 추가 매수 포착. iShares Russell 3000 ETF도 애플과 마이크로소프트를 추가 매수하며 대형 기술주에 대한 기관 투자자들의 관심 지속.",
-        "negative": "- PCE 물가 상승 지속: 근원 PCE 물가상승률이 3.26%, PCE 물가상승률이 3.84%로 연준의 목표치를 상회. 이는 연방기금 실효금리가 3.88%로 상승한 가운데, 금리 인하에 대한 시장의 기대감을 약화시키고 시장 불확실성을 증대시키는 요인.\n- 사이버 보안 리스크 부각: 미 공군 클라우드 플랫폼 해킹 소식이 전해지며 마이크로소프트, 아마존, 오라클, 알파벳 등 관련 기업들의 사이버 보안 리스크가 부각. 이는 기술 섹터 전반에 대한 투자 심리 위축 가능성 잔존.",
-        "mixed": "- WTI 유가 상승 및 OPEC+ 회담: WTI 유가가 85.05달러(+1.64%)로 상승하며 인플레이션 압력에 대한 우려를 키우는 동시에 에너지 섹터에는 긍정적인 영향을 미치는 혼재된 양상. OPEC+ 회담 결과에 따라 유가 변동성이 확대될 가능성 잔존.",
-        "watch": "- S&P 500 선물 지수 추이: 블랙프라이데이 세션 개장 전 S&P 500 선물 지수의 7,300선 유지 여부 및 추가 상승 동력 확인.\n- 국채금리 변동성: PCE 물가 상승 지속에 따른 금리 인하 기대 약화가 10년물 국채금리에 미치는 영향과 그에 따른 시장 반응 확인.\n- 주요 기술주 흐름: 애플, 마이크로소프트 등 빅테크 종목에 대한 매수세 지속 여부와 AI 관련주들의 추가 회복세 확인."
-      },
-      "report_at": "2026-11-27(금) 21:51 KST"
     }
   ],
-  "updated_at": "2026-11-28T23:21:39Z",
+  "updated_at": "2026-11-29T02:51:55Z",
   "max_entries": 10
 }
