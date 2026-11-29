@@ -1,6 +1,89 @@
 {
   "entries": [
     {
+      "id": "2026-11-29-18:20",
+      "timestamp_kst": "2026-11-29(일) 18:20 KST",
+      "key_event": {
+        "name": "고용보고서 발표 대기",
+        "name_en": "Anticipation of Jobs Report",
+        "time": "12월 4일(금) 08:30 ET",
+        "why": "향후 Fed 통화정책 방향, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
+        "why_en": "Future Fed policy direction, increased market volatility (Dec 4 (Fri) 08:30 ET)"
+      },
+      "positive_total": 45,
+      "negative_total": 55,
+      "summary": "미 국채금리 상승 압력으로 부정 우위, 시장 불확실성 완화 일부 상쇄",
+      "summary_en": "Negative bias on US Treasury Yields Upward Pressure, partly offset by Reduced Market Uncertainty",
+      "positive_factors": [
+        {
+          "score": 30,
+          "name": "시장 불확실성 완화",
+          "name_en": "Reduced Market Uncertainty",
+          "desc": "VIX 공포지수 23.81 (-11.16%) 하락: 투자 심리 개선",
+          "desc_en": "VIX fear index fell to 23.81 (-11.16%), indicating improved investor sentiment",
+          "category": "vix_risk_sentiment"
+        },
+        {
+          "score": 15,
+          "name": "AI 인프라 투자 기대",
+          "name_en": "AI Infrastructure Investment Hopes",
+          "desc": "Alphabet 및 AI 인프라 관련 긍정적 전망 기사 확산",
+          "desc_en": "Positive outlook articles circulating regarding Alphabet and AI infrastructure",
+          "category": "ai_tech_valuation"
+        }
+      ],
+      "negative_factors": [
+        {
+          "score": 25,
+          "name": "미 국채금리 상승 압력",
+          "name_en": "US Treasury Yields Upward Pressure",
+          "desc": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담",
+          "desc_en": "US 10-year Treasury yield rose to 4.94%(+1.82%) and 30-year to 5.32%(+1.72%), pressuring growth stock valuations",
+          "category": "rates_treasury"
+        },
+        {
+          "score": 15,
+          "name": "달러 강세 지속",
+          "name_en": "Continued Dollar Strength",
+          "desc": "달러인덱스 DXY 104.03 (+0.35%) 상승: 수출 기업 실적 및 신흥국 자금 유출 우려",
+          "desc_en": "DXY dollar index rose to 104.03 (+0.35%), raising concerns for export company earnings and emerging market capital outflow",
+          "category": "dollar_fx"
+        },
+        {
+          "score": 15,
+          "name": "OPEC+ 산유량 회담 경계",
+          "name_en": "OPEC+ Output Talks Caution",
+          "desc": "OPEC+의 2027년 산유량 쿼터 논의 예정: 유가 변동성 확대 가능성",
+          "desc_en": "OPEC+ scheduled to discuss 2027 oil output quotas, potentially increasing oil price volatility",
+          "category": "oil_energy"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "고용보고서 발표 대기",
+          "name_en": "Anticipation of Jobs Report",
+          "desc": "12월 4일(금) 08:30 ET 발표될 고용보고서 결과에 따라 Fed 통화정책 방향 및 시장 변동성 확대 가능성",
+          "desc_en": "The upcoming jobs report on December 4th (Fri) 08:30 ET could significantly influence Fed monetary policy and market volatility",
+          "category": "macro_data"
+        },
+        {
+          "name": "주식시장 조정 경고 신호",
+          "name_en": "Stock Market Correction Warnings",
+          "desc": "일부 전문가들은 현재 S&P 500 랠리를 반등으로 보고 7,000-7,100 재시험 가능성 언급",
+          "desc_en": "Some experts view the current S&P 500 rally as a countertrend bounce, suggesting a retest of 7,000-7,100",
+          "category": "other"
+        }
+      ],
+      "report": {
+        "overview": "- 11월27일(금, 뉴욕)장 판세: 미 국채금리 상승 압력에 따른 부정적 요인이 우위를 점하며 총점 긍정 45 대 부정 55로 마감.\n- 주요 원인: 견조한 고용 지표와 인플레이션 우려가 연준의 매파적 기조 유지 가능성을 높여 국채금리 상승을 유발, 성장주 투자 심리 위축.\n- 상쇄 요인: VIX 공포지수 하락으로 시장 불확실성 일부 완화 및 AI 인프라 투자 기대감 유입으로 하방 압력 제한.\n- 향후 전망: 다가오는 고용보고서 발표가 연준 통화정책 방향의 주요 변수로 작용하며 시장 변동성 확대 가능성 잔존.",
+        "positive": "- 시장 불확실성 완화: VIX 공포지수가 23.81로 11.16% 하락하며 투자 심리 개선 신호 포착, 시장의 단기적인 불안감 해소에 기여.\n- AI 인프라 투자 기대: Alphabet 등 주요 기술 기업의 AI 인프라 투자 확대에 대한 긍정적 전망 기사가 확산, AI 관련 산업 전반에 대한 기대감 증폭.",
+        "negative": "- 미 국채금리 상승 압력: 미 10년 국채금리 4.94%(+1.82%), 미 30년 국채금리 5.32%(+1.72%) 상승, 이는 성장주에 대한 할인율 부담을 가중시켜 기술주 중심의 시장 하락 압력으로 작용.\n- 달러 강세 지속: 달러인덱스 DXY가 104.03으로 0.35% 상승, 수출 기업의 실적에 부정적인 영향을 미치고 신흥국으로부터의 자금 유출 우려를 심화.\n- OPEC+ 산유량 회담 경계: OPEC+가 2027년 산유량 쿼터 논의를 앞두고 있어 유가 변동성 확대 가능성 제기, 이는 인플레이션 압력으로 이어질 수 있다는 경계심 유발.",
+        "mixed": "- 고용보고서 발표 대기: 12월 4일(금) 08:30 ET에 발표될 고용보고서 결과에 따라 연준의 향후 통화정책 방향이 결정될 가능성, 이는 시장의 큰 변동성을 야기할 수 있는 양면적 요인.\n- 주식시장 조정 경고 신호: 일부 금융 전문가들은 현재 S&P 500 랠리를 일시적인 반등(countertrend bounce)으로 평가하며 7,000-7,100선 재시험 가능성을 언급, 시장의 추가 조정 가능성에 대한 우려와 동시에 상승 여력에 대한 기대가 공존.",
+        "watch": "- 미 국채금리 추이: 미 10년 및 30년 국채금리의 추가적인 상승 또는 하락 여부 확인, 이는 성장주 투자 심리에 직접적인 영향 미칠 것으로 예상.\n- 달러인덱스 DXY 변동: 달러 강세 지속 여부 또는 반전 신호 확인, 수출 기업 실적 및 글로벌 자금 흐름에 중요한 지표.\n- VIX 공포지수 움직임: VIX 지수의 추가 하락 또는 반등 여부 확인, 시장의 전반적인 투자 심리 변화를 가늠하는 지표."
+      },
+      "report_at": "2026-11-29(일) 18:20 KST"
+    },
+    {
       "id": "2026-11-29-11:50",
       "timestamp_kst": "2026-11-29(일) 11:50 KST",
       "key_event": {
@@ -572,83 +655,8 @@
         "watch": "- 국채금리 추이: 미10년 국채금리의 추가 상승 여부 확인 (향후 12시간 내 실시간 추이).\n- 달러인덱스(DXY) 추이: 달러 강세 지속 여부 및 변화 확인 (향후 12시간 내 실시간 추이).\n- VIX 공포지수 추이: 시장의 위험 선호 심리 지속 여부 확인 (향후 12시간 내 실시간 추이)."
       },
       "report_at": "2026-11-28(토) 07:01 KST"
-    },
-    {
-      "id": "2026-11-27-23:20",
-      "timestamp_kst": "2026-11-27(금) 23:20 KST",
-      "key_event": {
-        "name": "기술주 프리마켓 반등",
-        "name_en": "Tech Stocks Rebound in Premarket",
-        "time": "2026-11-27 프리마켓",
-        "why": "AI 섹터 회복, 시장 심리 개선, 선물 지수 상승",
-        "why_en": "AI sector recovery, improved market sentiment, rising futures"
-      },
-      "positive_total": 55,
-      "negative_total": 45,
-      "summary": "기술주 프리마켓 반등으로 긍정 우위, PCE 물가 상승 우려 상쇄",
-      "summary_en": "Positive bias due to tech premarket rebound, offsetting PCE inflation concerns",
-      "positive_factors": [
-        {
-          "score": 35,
-          "name": "AI 섹터 회복 조짐",
-          "name_en": "Signs of AI Sector Recovery",
-          "desc": "엔비디아 주가 반등 및 관련 기술주 프리마켓 상승: AI 관련 투자 심리 개선",
-          "desc_en": "Nvidia stock rebound and related tech stocks rising in premarket: improved AI investment sentiment",
-          "category": "ai_tech_valuation"
-        },
-        {
-          "score": 20,
-          "name": "애플 스마트폰 시장 점유율 확대",
-          "name_en": "Apple Smartphone Market Share Expansion",
-          "desc": "메모리 부족으로 안드로이드폰 출하량 감소: 애플의 미국 스마트폰 시장 점유율 57% 기록",
-          "desc_en": "Memory crunch squeezes Android phones: Apple now ships 57% of U.S. smartphones",
-          "category": "company_specific"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 25,
-          "name": "PCE 물가 상승 지속",
-          "name_en": "Persistent PCE Inflation",
-          "desc": "근원 PCE 3.26%, PCE 3.84%로 연준 목표 상회: 금리 인하 기대 약화 및 긴축 장기화 우려",
-          "desc_en": "Core PCE at 3.26%, PCE at 3.84%, exceeding Fed target: weakening rate cut expectations and prolonged tightening concerns",
-          "category": "macro_data"
-        },
-        {
-          "score": 20,
-          "name": "미 국채금리 상승 압력",
-          "name_en": "Upward Pressure on US Treasury Yields",
-          "desc": "미10년 국채금리 4.91%(+1.20%) 상승: 높은 금리 수준 유지로 성장주 할인율 부담 지속",
-          "desc_en": "US 10-year Treasury yield rises to 4.91%(+1.20%): sustained high rates continue to pressure growth stock valuations",
-          "category": "rates_treasury"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "WTI 유가 상승 및 OPEC+ 회담",
-          "name_en": "WTI Oil Price Rise and OPEC+ Meeting",
-          "desc": "WTI 원유 84.42달러(+0.88%) 상승: 지정학적 긴장 및 OPEC+ 회담 결과에 대한 불확실성 공존",
-          "desc_en": "WTI crude oil rises to $84.42 (+0.88%): geopolitical tensions and uncertainty surrounding OPEC+ meeting outcomes coexist",
-          "category": "oil_energy"
-        },
-        {
-          "name": "엔비디아 칩 주문 동결 소식",
-          "name_en": "Nvidia Chip Order Freeze News",
-          "desc": "엔비디아의 동남아 4개국 칩 주문 동결 소식: 단기 공급망 우려와 장기 AI 수요 기대감 혼재",
-          "desc_en": "Nvidia freezing chip orders to four Southeast Asian countries: short-term supply chain concerns mixed with long-term AI demand expectations",
-          "category": "supply_chain"
-        }
-      ],
-      "report": {
-        "overview": "- 11월25일(수, 뉴욕)장 총점: 기술주 프리마켓 반등에 힘입어 긍정 55 대 부정 45로 긍정 우위 마감.\n- 주요 원인: AI 섹터의 회복 조짐과 애플의 스마트폰 시장 점유율 확대가 시장 심리 개선에 기여.\n- 하방 압력: PCE 물가 상승 지속 및 미 국채금리 상승 압력으로 인한 긴축 장기화 우려 상존.",
-        "positive": "- AI 섹터 회복 조짐: 엔비디아 주가 반등 및 관련 기술주 프리마켓 상승으로 AI 관련 투자 심리 개선, 선물 지수 상승 견인.\n- 애플 스마트폰 시장 점유율 확대: 메모리 부족으로 인한 안드로이드폰 출하량 감소 속, 애플의 미국 스마트폰 시장 점유율 57% 기록하며 시장 내 입지 강화.",
-        "negative": "- PCE 물가 상승 지속: 근원 PCE 3.26%, PCE 3.84%로 연준 목표 상회하며 금리 인하 기대 약화 및 긴축 장기화 우려 증폭.\n- 미 국채금리 상승 압력: 미10년 국채금리 4.91%(+1.20%) 상승하며 높은 금리 수준 유지, 성장주 할인율 부담 지속.",
-        "mixed": "- WTI 유가 상승 및 OPEC+ 회담: WTI 원유 84.42달러(+0.88%) 상승하며 지정학적 긴장 및 OPEC+ 회담 결과에 대한 불확실성 공존.\n- 엔비디아 칩 주문 동결 소식: 엔비디아의 동남아 4개국 칩 주문 동결 소식으로 단기 공급망 우려와 장기 AI 수요 기대감 혼재.",
-        "watch": "- 미 국채금리 추이: 미10년 국채금리 4.91%(+1.20%) 수준 유지 또는 추가 상승 여부 확인.\n- 유가 변동성: WTI 유가 84.42달러 수준 유지 또는 OPEC+ 회담 결과에 따른 추가 변동성 확인."
-      },
-      "report_at": "2026-11-27(금) 23:20 KST"
     }
   ],
-  "updated_at": "2026-11-29T02:51:55Z",
+  "updated_at": "2026-11-29T09:21:53Z",
   "max_entries": 10
 }
