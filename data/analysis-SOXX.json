@@ -3,8 +3,8 @@
   "name": "반도체 ETF (iShares)",
   "assetType": "etf",
   "market": "us",
-  "updatedAt": "2026-11-30T08:20:39.754Z",
-  "analysisAt": "2026-11-30T08:20:39.754Z",
+  "updatedAt": "2026-11-30T11:20:41.293Z",
+  "analysisAt": "2026-11-30T11:20:41.293Z",
   "analysisPreserved": false,
   "price": {
     "current": 134.07,
@@ -13,7 +13,7 @@
     "high52": 218.65,
     "low52": 94.81,
     "pos52": 31.7,
-    "marketState": "CLOSED",
+    "marketState": "PRE",
     "quoteTime": 1795802400,
     "extPrice": null,
     "extChange": null,
@@ -67,17 +67,17 @@
     "action": "관망",
     "buyScore": 5,
     "scoreReason": "RSI 중립 구간 횡보, MACD 악화 지속",
-    "scoreReasonEn": "RSI neutral range, MACD worsening",
+    "scoreReasonEn": "RSI neutral range consolidation, MACD worsening",
     "rsiTrajectory": "36.0 → 41.6 (중립 구간 횡보)",
     "rsiTrajectoryEn": "36.0 → 41.6 (staying neutral)",
     "macdTrajectory": "히스토 -0.2848 → -0.4473 (악화)",
-    "macdTrajectoryEn": "histo -0.2848 → -0.4473 (worsening)",
-    "pricePattern": "5일 저가 > 20일 저가, 5일 고가 < 20일 고가: 횡보",
-    "pricePatternEn": "5-day low > 20-day low, 5-day high < 20-day high: sideways",
+    "macdTrajectoryEn": "histogram -0.2848 → -0.4473 (worsening)",
+    "pricePattern": "Higher Low 패턴 형성 중",
+    "pricePatternEn": "Forming Higher Low pattern",
     "volComment": "거래량비 0.63 (위축)",
-    "bbPosition": "중단",
-    "reason": "RSI는 과매도 구간 탈출 후 중립 구간에서 횡보 중. MACD 히스토그램은 음수 구간에서 악화 지속. 5일 평균 대비 거래량 비율 0.63으로 위축. 20일 이동평균선 $142.59 하향 돌파 후 저항 확인. 현재가 $134.07은 스윙 지지선 $130.75 근접. 추세 전환 신호 미확인으로 관망 유지.",
-    "reasonEn": "RSI exited oversold and is consolidating in neutral territory. MACD histogram continues to worsen in negative territory. Volume ratio at 0.63, indicating contraction. Price is below the 20-day MA at $142.59, acting as resistance. Current price of $134.07 is near the swing support at $130.75. No confirmed trend reversal signals, maintaining a wait-and-see approach.",
+    "bbPosition": "중단근처",
+    "reason": "RSI 41.6으로 중립 구간 횡보 지속, MACD 히스토그램 -0.4473으로 악화. 5일 연속 관망 판정 유지. SMA5 $130.86으로 스윙 지지선 $130.75와 근접. ADX 32.9로 뚜렷한 추세 형성 중이나, -DI 39.8이 +DI 20.8보다 우위. 매수 진입은 SMA20 $142.59 상향 돌파 및 MACD 개선 확인 후 고려.",
+    "reasonEn": "RSI at 41.6 continues to consolidate in the neutral zone, and MACD histogram at -0.4473 is worsening. Maintaining a wait-and-see stance for 5 consecutive sessions. SMA5 at $130.86 is close to the swing support at $130.75. ADX at 32.9 indicates a clear trend, but -DI at 39.8 is stronger than +DI at 20.8. Consider entering a buy position only after confirming a move above SMA20 at $142.59 and MACD improvement.",
     "entry": 134.07,
     "stop": 114.46,
     "target": 173.29,
@@ -87,26 +87,24 @@
     "profitTarget1": 173.29,
     "profitTarget2": 202.7,
     "stopLoss": 114.46,
-    "narrative": "[추세 위치]\n· 현재가($134.07) vs SMA5/20/50($130.86/$142.59/$165.28): 단기 강세, 중기 약세\n· SMA100/200($170.36/$161.16) 대비 위치: 중장기 추세 약세\n· 52주 위치(31.7%) + 현 가격대 역사적 저점 부근\n[모멘텀 지표]\n· RSI 궤적 (36.0→41.6) + 중립 구간 횡보 + 방향성 결여\n· MACD 히스토그램 궤적 (-0.2848→-0.4473) + 악화 진단 + 약세 지속 신호\n· 볼린저밴드 현재가 위치 (중단 $142.59) + 밴드폭 27.53% 수준\n[지지·저항 구조]\n· 스윙 지지선 ($130.75) + 근거 (가격 패턴 기반)\n· 스윙 저항선 ($158.58) + 돌파 시 의미\n· 5일/20일 고가·저가 패턴 (Higher Low, Lower High): 횡보\n[거래량·결론]\n· 거래량 비율 (0.63배) + 움직임의 신뢰도 위축\n· 현 구간 진단 (축적구간) + 진입 조건 미충족",
-    "narrativeEn": "[Trend Position]\n· Current price ($134.07) vs SMA5/20/50 ($130.86/$142.59/$165.28): short-term bullish, mid-term bearish\n· Position vs SMA100/200 ($170.36/$161.16): long-term bearish\n· 52-week position (31.7%) + near historical lows\n[Momentum Indicators]\n· RSI trajectory (36.0→41.6) + consolidating in neutral + lack of direction\n· MACD histogram trajectory (-0.2848→-0.4473) + worsening diagnosis + continued weakness signal\n· Bollinger Band current price position (middle band $142.59) + 27.53% band width\n[Support & Resistance Structure]\n· Swing support ($130.75) + basis (price pattern based)\n· Swing resistance ($158.58) + significance upon breakout\n· 5-day/20-day high/low pattern (Higher Low, Lower High): sideways\n[Volume & Conclusion]\n· Volume ratio (0.63x) + low confidence in movement\n· Current phase diagnosis (accumulation) + entry conditions unmet",
-    "patternNote": "5일 저가 > 20일 저가, 5일 고가 < 20일 고가 패턴으로 횡보 구간 확인.",
-    "patternNoteEn": "5-day low > 20-day low and 5-day high < 20-day high pattern confirms a sideways range.",
+    "narrative": "[추세 위치]\n· 현재가($134.07) vs SMA5/20/50($130.86/$142.59/$156.97): 단기 추세 하회, 중기 추세 하회\n· SMA100/200($170.36/$161.16) 대비 위치: 중장기 추세 하회\n· 52주 위치(31.7%) + 현 가격대 역사적 저점 부근\n[모멘텀 지표]\n· RSI 궤적 (36.0→41.6): 과매도 구간 탈출 후 중립 구간 횡보 중\n· MACD 히스토그램 궤적 (-0.2848→-0.4473): 약세 지속\n· 볼린저밴드 현재가 위치 (중단 $142.59): 중단 부근 횡보\n[지지·저항 구조]\n· 스윙 지지선 ($130.75): SMA5와 근접\n· 스윙 저항선 ($158.58): SMA50 상회 필요\n· 5일/20일 고가·저가 패턴 (Higher Low): 회복 신호\n[거래량·결론]\n· 거래량 비율 (0.63): 움직임의 신뢰도 위축\n· 현 구간 진단 (축적구간): 매수 진입은 SMA20 상향 돌파 및 MACD 개선 확인 후 고려",
+    "narrativeEn": "[Trend Position]\n· Current price ($134.07) vs SMA5/20/50 ($130.86/$142.59/$156.97): below short-term trend, below mid-term trend\n· Position vs SMA100/200 ($170.36/$161.16): below long-term trend\n· 52-week position (31.7%) + current price range near historical lows\n[Momentum Indicators]\n· RSI trajectory (36.0→41.6): exiting oversold, consolidating in neutral zone\n· MACD histogram trajectory (-0.2848→-0.4473): continued weakness\n· Bollinger Band current price position (Mid Band $142.59): consolidating near the mid band\n[Support & Resistance Structure]\n· Swing support ($130.75): close to SMA5\n· Swing resistance ($158.58): requires breaking above SMA50\n· 5-day/20-day high/low pattern (Higher Low): recovery signal\n[Volume & Conclusion]\n· Volume ratio (0.63): subdued confidence in movement\n· Current phase diagnosis (Accumulation phase): consider buy entry after confirming move above SMA20 and MACD improvement",
+    "patternNote": "Higher Low 패턴 형성 중, SMA5와 스윙 지지선 근접 구간",
+    "patternNoteEn": "Forming Higher Low pattern, consolidating near SMA5 and swing support.",
     "keyPoints": [
-      "RSI 중립 구간 횡보, 과매도 탈출 후 방향성 부재",
-      "MACD 히스토그램 음수 구간에서 악화 지속, 약세 우위",
-      "거래량 비율 0.63으로 위축, 움직임 신뢰도 하락",
-      "현재가 $134.07은 스윙 지지선 $130.75 근접, 반등 여부 확인 필요"
+      "RSI 41.6 중립 구간 횡보, MACD 히스토그램 악화 지속",
+      "SMA5 $130.86이 스윙 지지선 $130.75와 근접",
+      "ADX 32.9 추세 형성 중이나 -DI 우위, 거래량 위축"
     ],
     "keyPointsEn": [
-      "RSI consolidating in neutral after exiting oversold, lacking clear direction",
-      "MACD histogram worsening in negative territory, indicating bearish bias",
-      "Volume ratio at 0.63, reducing confidence in price movement",
-      "Current price $134.07 near swing support $130.75, awaiting confirmation of bounce"
+      "RSI at 41.6 consolidating in neutral zone, MACD histogram continues to worsen",
+      "SMA5 at $130.86 is near swing support at $130.75",
+      "ADX at 32.9 trending but -DI dominant, volume subdued"
     ],
-    "riskNote": "ADX 32.9로 뚜렷한 추세 형성 중이나, -DI가 +DI보다 높아 하락 압력 우위. 단기 반등 후 재차 하락 가능성.",
-    "riskNoteEn": "ADX at 32.9 indicates a clear trend, but -DI is higher than +DI, suggesting downward pressure. Potential for a short-term bounce followed by further decline.",
-    "continuity": "직전 2거래일 연속 관망 판독 유지. 금일 RSI 중립 구간 횡보 및 MACD 악화 지속으로 관망 판정 유지.",
-    "continuityEn": "The wait-and-see stance has been maintained for the past two trading sessions. Today's read continues this, with RSI consolidating in neutral and MACD worsening.",
+    "riskNote": "ADX 32.9로 뚜렷한 추세 형성 중이나 -DI 우위, 거래량 위축으로 인한 위장 반등 가능성 경계",
+    "riskNoteEn": "Risk of a fake rally due to ADX trending at 32.9 but with -DI dominance and subdued volume.",
+    "continuity": "직전 2거래일 연속 관망 판정 유지. 금일도 RSI 중립 구간 횡보 및 MACD 악화 지속으로 관망 판정 유지.",
+    "continuityEn": "The wait-and-see stance has been maintained for the past 2 trading sessions. Today, the wait-and-see stance is maintained due to continued consolidation in the RSI neutral zone and worsening MACD.",
     "confluenceChecklist": {
       "volumeConfirmed": false,
       "resistanceReclaimed": false,
@@ -117,6 +115,6 @@
       "verdict": "위장 가능성: 신중 필요"
     },
     "levelsAdjusted": true,
-    "levelsAdjustedReason": "손절폭 ATR 0.59배 < 1"
+    "levelsAdjustedReason": "손절폭 ATR 0.72배 < 1"
   }
 }
