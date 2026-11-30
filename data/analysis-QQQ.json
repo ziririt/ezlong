@@ -3,56 +3,56 @@
   "name": "나스닥 100 ETF",
   "assetType": "etf",
   "market": "us",
-  "updatedAt": "2026-11-30T16:19:39.216Z",
-  "analysisAt": "2026-11-30T16:19:39.216Z",
+  "updatedAt": "2026-11-30T17:19:33.032Z",
+  "analysisAt": "2026-11-30T17:19:33.032Z",
   "analysisPreserved": false,
   "price": {
-    "current": 658.93,
-    "change": 7.94,
+    "current": 658.925,
+    "change": 7.935,
     "changePct": 1.22,
     "high52": 762.86,
     "low52": 555.6,
     "pos52": 49.9,
     "marketState": "REGULAR",
-    "quoteTime": 1796055570,
+    "quoteTime": 1796059165,
     "extPrice": null,
     "extChange": null,
     "extChangePct": null
   },
   "indicators": {
-    "sma20": 661.935,
-    "sma50": 704.4806,
-    "sma100": 706.8464,
+    "sma20": 661.9348,
+    "sma50": 704.4805,
+    "sma100": 706.8463,
     "sma200": 683.0454,
     "rsi": 46.39,
     "macd": {
-      "macd": -16.895377,
-      "signal": -17.672451,
-      "histogram": 0.777074
+      "macd": -16.895776,
+      "signal": -17.67253,
+      "histogram": 0.776754
     },
     "bb": {
-      "upper": 704.6736,
-      "middle": 661.935,
-      "lower": 619.1964,
+      "upper": 704.6734,
+      "middle": 661.9348,
+      "lower": 619.1961,
       "bandwidth": 0.1291
     },
     "adx": {
-      "plusDI": 22.93,
-      "minusDI": 37.09,
-      "adx": 31.65,
+      "plusDI": 22.96,
+      "minusDI": 37.07,
+      "adx": 31.64,
       "status": "뚜렷한 추세"
     },
-    "atr": 20.33
+    "atr": 20.3379
   },
   "levels": {
     "swingResistance": 721.89,
     "swingSupport": 647.05,
     "pivot": {
-      "pp": 655.54,
+      "pp": 655.53,
       "r1": 704.84,
       "r2": 750.76,
       "s1": 609.62,
-      "s2": 560.32
+      "s2": 560.31
     }
   },
   "analysis": {
@@ -67,54 +67,54 @@
     "action": "매수",
     "buyScore": 6,
     "scoreReason": "RSI 과매도 탈출 + Higher Low 회복 초입",
-    "scoreReasonEn": "RSI exiting oversold + Higher Low recovery initiation",
+    "scoreReasonEn": "RSI exiting oversold + early Higher Low recovery",
     "rsiTrajectory": "26.6 → 46.4 (과매도탈출)",
     "rsiTrajectoryEn": "26.6 → 46.4 (exiting oversold)",
-    "macdTrajectory": "히스토 -4.7749 → 0.7771 (개선)",
-    "macdTrajectoryEn": "histogram -4.7749 → 0.7771 (improving)",
+    "macdTrajectory": "히스토 -4.7749 → 0.7768 (개선)",
+    "macdTrajectoryEn": "histogram -4.7749 → 0.7768 (improving)",
     "pricePattern": "Higher Low 회복 초입",
-    "pricePatternEn": "Higher Low recovery initiation",
-    "volComment": "거래량비 0.20 (위축)",
+    "pricePatternEn": "Early Higher Low recovery",
+    "volComment": "거래량비 0.26 (위축)",
     "bbPosition": "중단근처",
-    "reason": "RSI 26.6→46.4 과매도 구간 탈출 확인, MACD 히스토그램 -4.7749→0.7771 개선으로 바닥 다지기 신호. 5일 저가 607.74 > 20일 저가 606.23으로 Higher Low 패턴 형성 초입.",
-    "reasonEn": "RSI 26.6→46.4 confirmed exit from oversold territory, MACD histogram -4.7749→0.7771 improvement signals bottoming. 5-day low 607.74 > 20-day low 606.23 forms the initiation of a Higher Low pattern.",
-    "entry": 658.93,
+    "reason": "RSI 26.6→46.4 과매도 구간 탈출 확인.\nMACD 히스토그램 -4.7749→0.7768 개선.\n5일 저가 $607.74, 20일 저가 $606.23으로 Higher Low 패턴 초입.\n주봉 RSI 45.0, ADX 31.6으로 추세 형성 초기 국면.\n이동평균선 SMA20 $661.93 저항 돌파 시도 중.",
+    "reasonEn": "RSI confirmed exit from oversold at 26.6→46.4.\nMACD histogram improved from -4.7749 to 0.7768.\nPrice pattern shows early Higher Low with 5-day low at $607.74 and 20-day low at $606.23.\nWeekly RSI at 45.0 and ADX at 31.6 indicate early trend formation.\nAttempting to break SMA20 resistance at $661.93.",
+    "entry": 658.92,
     "stop": 609.62,
-    "target": 757.55,
+    "target": 757.53,
     "invalidation": 609.62,
-    "weeklyConflict": "충돌 없음",
-    "weeklyConflictEn": "No conflict",
-    "profitTarget1": 757.55,
-    "profitTarget2": 831.51,
+    "weeklyConflict": "주봉 SMA20 $700.46 하회 중이나 일봉 신호 우선",
+    "weeklyConflictEn": "Weekly below SMA20 at $700.46, but daily signals take precedence",
+    "profitTarget1": 757.53,
+    "profitTarget2": 831.49,
     "stopLoss": 609.62,
-    "narrative": "[추세 위치]\n· 현재가($658.93) vs SMA5($646.60)/SMA20($661.94)/SMA50($704.48): 단기 상회, 중기 하회\n· SMA100($706.85)/SMA200($683.05) 대비 하회: 중장기 추세 약화\n· 52주 위치(49.9%) + 현 가격대 역사적 중간 수준\n[모멘텀 지표]\n· RSI 궤적 (26.6→46.4): 과매도 탈출, 상승 방향성 확인\n· MACD 히스토그램 궤적 (-4.7749→0.7771): 개선, 바닥 다지기 신호\n· 볼린저밴드 현재가 위치 (중단 $661.93): 중단 부근 횡보 구간\n[지지·저항 구조]\n· 스윙 지지선 ($647.05): SMA5 기반 지지선 근접\n· 스윙 저항선 ($721.89): 상단 돌파 시 강세 전환 가능성\n· 5일/20일 고가·저가 패턴 (Higher Low 회복 초입): 약세 둔화 신호\n[거래량·결론]\n· 거래량 비율 (0.20배): 위축된 거래량, 움직임 신뢰도 하락\n· 현 구간 진단 (축적구간): RSI 회복 및 MACD 개선으로 매수 진입 고려 구간",
-    "narrativeEn": "[Trend Position]\n· Current Price ($658.93) vs SMA5 ($646.60)/SMA20 ($661.94)/SMA50 ($704.48): above short-term, below mid-term\n· Below SMA100 ($706.85)/SMA200 ($683.05): mid-to-long term trend weakening\n· 52-week position (49.9%) + current price level at historical midpoint\n[Momentum Indicators]\n· RSI Trajectory (26.6→46.4): exiting oversold, confirmed upward momentum\n· MACD Histogram Trajectory (-4.7749→0.7771): improving, signaling bottoming process\n· Bollinger Band Current Price Position (Middle Band $661.93): trading near the middle band\n[Support & Resistance]\n· Swing Support ($647.05): approaching SMA5 support level\n· Swing Resistance ($721.89): potential bullish breakout if surpassed\n· 5-day/20-day High/Low Pattern (Higher Low recovery initiation): signaling weakening downtrend\n[Volume & Conclusion]\n· Volume Ratio (0.20x): subdued volume, reduced conviction in price movement\n· Current Phase Diagnosis (Accumulation Phase): consideration for entry due to RSI recovery and MACD improvement",
-    "patternNote": "Higher Low 패턴 회복 초입 구간 진입, 추세 전환 기대.",
-    "patternNoteEn": "Entering a Higher Low pattern recovery initiation phase, expecting a trend reversal.",
+    "narrative": "[추세 위치]\n· 현재가($658.92) vs SMA5($646.59)/SMA20($661.93)/SMA50($704.48): 단기 강세, 중기 약세 전환 국면\n· SMA100($706.85)/SMA200($683.05) 대비 위치: 중장기 추세 약세\n· 52주 위치(49.9%) + 현 가격대 역사적 중간 수준\n[모멘텀 지표]\n· RSI 궤적 (26.6→46.4): 과매도 구간 탈출, 상승 모멘텀 확인\n· MACD 히스토그램 궤적 (-4.7749→0.7768): 개선세 확인, 약세 수렴 종료 신호\n· 볼린저밴드 현재가 위치 (중단 $661.93): 중단 부근 횡보, 밴드폭 12.91% 축소\n[지지·저항 구조]\n· 스윙 지지선 ($647.05): SMA5 기반, 하회 시 약세 전환 가능성\n· 스윙 저항선 ($721.89): 52주 고가 대비 원거리, 돌파 시 강세 전환 기대\n· 5일/20일 고가·저가 패턴 (Higher Low 초입): 회복 신호 확인\n[거래량·결론]\n· 거래량 비율 (0.26배): 위축된 거래량, 움직임 신뢰도 하락\n· 현 구간 진단 (축적구간): RSI 과매도 탈출 및 MACD 개선으로 매수 진입 고려",
+    "narrativeEn": "[Trend Position]\n· Current Price ($658.92) vs SMA5 ($646.59)/SMA20 ($661.93)/SMA50 ($704.48): Short-term bullish, mid-term trend reversal phase.\n· Position vs SMA100 ($706.85)/SMA200 ($683.05): Medium to long-term trend bearish.\n· 52-week position (49.9%) + Current price level is historically intermediate.\n[Momentum Indicators]\n· RSI Trajectory (26.6→46.4): Exited oversold territory, confirming upward momentum.\n· MACD Histogram Trajectory (-4.7749→0.7768): Improvement confirmed, signaling end of bearish convergence.\n· Bollinger Band Current Price Position (Mid-band $661.93): Sideways near mid-band, band width contracting at 12.91%.\n[Support & Resistance Structure]\n· Swing Support ($647.05): Based on SMA5, potential bearish reversal if breached.\n· Swing Resistance ($721.89): Distant from 52-week high, bullish breakout expected.\n· 5-day/20-day High/Low Pattern (Early Higher Low): Confirming recovery signal.\n[Volume & Conclusion]\n· Volume Ratio (0.26x): Contracted volume, reducing confidence in price movement.\n· Current Phase Diagnosis (Accumulation Phase): Considering entry for buy due to RSI exiting oversold and MACD improvement.",
+    "patternNote": "5일 저가 $607.74, 20일 저가 $606.23으로 Higher Low 패턴 초입 확인.",
+    "patternNoteEn": "Early Higher Low pattern confirmed with 5-day low at $607.74 and 20-day low at $606.23.",
     "keyPoints": [
-      "RSI 26.6→46.4 과매도 탈출 및 MACD 히스토그램 개선으로 바닥 다지기 확인.",
-      "5일 저가 607.74 > 20일 저가 606.23으로 Higher Low 패턴 형성 초입.",
-      "거래량 비율 0.20으로 위축, 매수 진입 시 ATR 1.3배 손절(638.60) 적용."
+      "RSI 26.6→46.4 과매도 탈출 및 MACD 히스토그램 개선 확인.",
+      "Higher Low 패턴 초입으로 회복 신호 발생.",
+      "주봉 ADX 31.6으로 추세 형성 초기 국면 진입."
     ],
     "keyPointsEn": [
-      "RSI 26.6→46.4 confirmed oversold exit and MACD histogram improvement signals bottoming.",
-      "5-day low 607.74 > 20-day low 606.23 initiates a Higher Low pattern.",
-      "Volume ratio at 0.20 is subdued; applying 1.3x ATR stop loss (638.60) for entry."
+      "RSI exiting oversold (26.6→46.4) and MACD histogram improving.",
+      "Early Higher Low pattern signals potential recovery.",
+      "Entering early trend formation phase with weekly ADX at 31.6."
     ],
-    "riskNote": "ADX 31.6로 뚜렷한 추세 형성 중이나, 거래량 위축으로 인한 위장 반등 가능성 상존.",
-    "riskNoteEn": "ADX at 31.6 indicates a clear trend, but the risk of a fake rally persists due to subdued volume.",
-    "continuity": "직전 3거래일 연속 관망 판독 유지 후, 금일 RSI 과매도 탈출 및 MACD 개선 확인으로 매수 전환.",
-    "continuityEn": "After holding a wait-and-see stance for the past 3 sessions, shifted to a buy action today based on RSI exiting oversold and MACD improvement.",
+    "riskNote": "거래량비 0.26으로 움직임 신뢰도 하락 및 SMA20 저항 구간 진입.",
+    "riskNoteEn": "Low confidence in price movement due to low volume ratio (0.26) and entering resistance zone at SMA20.",
+    "continuity": "직전 3거래일 연속 매수 판독 유지. 금일 RSI 46.4, MACD 히스토그램 0.7768로 개선세 지속 확인.",
+    "continuityEn": "Buy read maintained for the past 3 consecutive sessions. Today confirms continued improvement with RSI at 46.4 and MACD histogram at 0.7768.",
     "confluenceChecklist": {
       "volumeConfirmed": false,
       "resistanceReclaimed": false,
       "adxLowRisk": true,
       "higherTimeframeAligned": false,
       "oversoldExtremeOrigin": true,
-      "score": "2/5",
+      "score": "3/5",
       "verdict": "초기 단계: 확인 관문 남음"
     },
     "levelsAdjusted": true,
-    "levelsAdjustedReason": "손익비 1.48 < 1.5 · 손절폭 ATR 1.00배 < 1"
+    "levelsAdjustedReason": "손익비 1.00 < 1.5"
   }
 }
