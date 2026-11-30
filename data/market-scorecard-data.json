@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-11-30-21:50",
+      "timestamp_kst": "2026-11-30(월) 21:50 KST",
+      "key_event": {
+        "name": "미 국채금리 상승 압력",
+        "name_en": "US Treasury Yields Rise",
+        "time": "프리마켓 진행 중",
+        "why": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담 지속",
+        "why_en": "US 10-year Treasury yield 4.94% (+1.82%), 30-year Treasury yield 5.32% (+1.72%) rise: sustained discount rate pressure on growth stocks"
+      },
+      "positive_total": 45,
+      "negative_total": 55,
+      "summary": "미 국채금리 상승 압력으로 부정 우위, 월스트리트 선물 상승 일부 상쇄",
+      "summary_en": "Negative bias on US Treasury Yields Rise, partly offset by Wall Street Futures Climb",
+      "positive_factors": [
+        {
+          "score": 45,
+          "name": "월스트리트 선물 상승",
+          "name_en": "Wall Street Futures Climb",
+          "desc": "AI 섹터 안정화 및 기술주 전반 상승세: 시장 전반의 위험 선호 심리 강화",
+          "desc_en": "AI sector stabilization and broad tech stock gains: strengthening overall market risk appetite",
+          "category": "vix_risk_sentiment"
+        }
+      ],
+      "negative_factors": [
+        {
+          "score": 35,
+          "name": "미 국채금리 상승 압력",
+          "name_en": "US Treasury Yields Rise",
+          "desc": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담 지속",
+          "desc_en": "US 10-year Treasury yield 4.94% (+1.82%), 30-year Treasury yield 5.32% (+1.72%) rise: sustained discount rate pressure on growth stocks",
+          "category": "rates_treasury"
+        },
+        {
+          "score": 20,
+          "name": "근원 PCE 물가 상승",
+          "name_en": "Core PCE Inflation Rises",
+          "desc": "근원 PCE 물가상승률 3.26%(+0.12%p) 기록: 연준의 긴축 기조 유지 가능성",
+          "desc_en": "Core PCE inflation rate 3.26% (+0.12%p): potential for Federal Reserve to maintain hawkish stance",
+          "category": "macro_data"
+        }
+      ],
+      "mixed_factors": [],
+      "report": {
+        "overview": "- 총점: 미 국채금리 상승 압력으로 부정 우위가 지속되는 시장 분위기 형성.\n- 핵심 원인: 미 국채금리 급등이 성장주 할인율에 부담을 주며 시장 전반의 투자 심리 위축.\n- 상쇄 요인: 월스트리트 선물 시장의 상승세와 AI 섹터의 안정화 및 기술주 전반의 강세가 일부 부정적 영향을 완화.\n- 하단 지지: AI 관련 기술주들의 견조한 흐름과 시장 전반의 위험 선호 심리 강화 시도가 하방 압력을 제한.",
+        "positive": "- 월스트리트 선물 상승: AI 섹터의 변동성 완화와 기술주 전반의 상승세가 월스트리트 선물 시장을 끌어올림. 블룸버그 등 주요 외신은 AI 관련 기술주들의 회복세가 글로벌 증시 상승을 견인하고 있다고 보도.\n- AI 섹터 안정화 및 기술주 전반 상승세: AI 기술에 대한 지속적인 관심과 투자가 기술주 섹터의 안정화를 이끌고 전반적인 상승세를 유지. 벤징가 등 외신은 기술주 전반의 랠리가 지수 선물 상승을 이끌고 있다고 언급.",
+        "negative": "- 미 국채금리 상승 압력: 미10년 국채금리가 4.94%(+1.82%), 미30년 국채금리가 5.32%(+1.72%)로 급등하며 시장에 강력한 부정적 압력으로 작용. 이는 특히 미래 현금 흐름에 대한 할인율을 높여 성장주에 대한 투자 매력을 감소시키고, 기업들의 자금 조달 비용 증가 우려를 야기.\n- 성장주 할인율 부담 지속: 높은 국채금리는 성장주의 미래 수익 가치를 현재 가치로 환산할 때 더 큰 폭으로 할인되게 만들어 투자 심리를 위축. 이는 기술주 중심의 나스닥 시장에 특히 부정적인 영향을 미치며, 투자자들이 고성장 기업 투자에 대한 신중한 태도를 유지하게 만드는 요인.\n- 근원 PCE 물가 상승: 근원 PCE 물가상승률이 3.26%(+0.12%p)를 기록하며 연방준비제도(Fed)의 긴축 기조 유지 가능성을 높임. 이는 시장의 금리 인하 기대감을 약화시키고, 고금리 환경이 장기화될 수 있다는 우려를 증폭시켜 주식 시장에 부정적인 영향을 미침. 내셔널 등 외신은 연준 정책 입안자들이 인플레이션 확대를 주시하고 있다고 보도.",
+        "mixed": "",
+        "watch": ""
+      },
+      "report_at": "2026-11-30(월) 21:50 KST"
+    },
+    {
       "id": "2026-11-30-18:20",
       "timestamp_kst": "2026-11-30(월) 18:20 KST",
       "key_event": {
@@ -642,69 +694,8 @@
         "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +2.69%, SPY 정규장 +1.62%). 지수를 움직인 원인은 확인되지 않았습니다.",
         "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +2.69%; SPY regular session +1.62%). No cause for the index move was identified."
       }
-    },
-    {
-      "id": "2026-11-29-07:00",
-      "timestamp_kst": "2026-11-29(일) 07:00 KST",
-      "key_event": {
-        "name": "고용보고서 발표 대기",
-        "name_en": "Anticipation for Jobs Report",
-        "time": "12월 4일(금) 08:30 ET",
-        "why": "향후 Fed 통화정책 방향, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
-        "why_en": "Future Fed policy direction, increased market volatility (Dec 4 (Fri) 08:30 ET)"
-      },
-      "positive_total": 0,
-      "negative_total": 100,
-      "summary": "국채금리 상승 압력으로 부정 우위",
-      "summary_en": "Negative bias on Treasury Yields Upward Pressure",
-      "positive_factors": [],
-      "negative_factors": [
-        {
-          "score": 55,
-          "name": "국채금리 상승 압력",
-          "name_en": "Treasury Yields Upward Pressure",
-          "desc": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담",
-          "desc_en": "US 10-year Treasury yield at 4.94% (+1.82%), 30-year at 5.32% (+1.72%): discount rate burden on growth stocks",
-          "category": "rates_treasury"
-        },
-        {
-          "score": 45,
-          "name": "PCE 물가 상승 지속",
-          "name_en": "Continued PCE Inflation Rise",
-          "desc": "근원 PCE 물가 3.26%, PCE 물가 3.84% 상승: Fed 긴축 기조 유지 우려",
-          "desc_en": "Core PCE inflation at 3.26%, PCE inflation at 3.84%: concerns about sustained Fed hawkish stance",
-          "category": "macro_data"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "지수는 상승: 재료 판정과 반대",
-          "name_en": "Indexes rose, against the read of the drivers",
-          "desc": "QQQ 정규장 +2.69%, SPY 정규장 +1.62%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
-          "desc_en": "QQQ regular session +2.69%; SPY regular session +1.62%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
-          "category": "other"
-        },
-        {
-          "name": "달러 강세 지속",
-          "name_en": "Continued Dollar Strength",
-          "desc": "달러인덱스 DXY 104.01(+0.33%) 상승: 미국 수출 기업 실적 및 신흥국 자금 유출 우려",
-          "desc_en": "Dollar Index DXY rose to 104.01 (+0.33%): concerns for US export company earnings and emerging market capital outflow",
-          "category": "dollar_fx"
-        }
-      ],
-      "one_sided": {
-        "empty": "positive",
-        "why": "direction",
-        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
-        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
-        "floor": 0
-      },
-      "price_check": {
-        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +2.69%, SPY 정규장 +1.62%). 지수를 움직인 원인은 확인되지 않았습니다.",
-        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +2.69%; SPY regular session +1.62%). No cause for the index move was identified."
-      }
     }
   ],
-  "updated_at": "2026-11-30T09:22:03Z",
+  "updated_at": "2026-11-30T12:52:06Z",
   "max_entries": 10
 }
