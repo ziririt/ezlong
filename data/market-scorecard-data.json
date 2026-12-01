@@ -1,6 +1,76 @@
 {
   "entries": [
     {
+      "id": "2026-12-02-08:20",
+      "timestamp_kst": "2026-12-02(수) 08:20 KST",
+      "key_event": {
+        "name": "미 국채금리 상승 압력 지속",
+        "name_en": "Sustained US Treasury Yield Rise",
+        "time": "2026년 12월 1일 포스트마켓",
+        "why": "성장주 할인율 부담, 인플레이션 우려, 금리 인상 압력",
+        "why_en": "Growth stock discount rate burden, inflation concerns, rate hike pressure"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "미 국채금리 상승 압력으로 부정 우위, AI 반도체 섹터 강세 일부 상쇄",
+      "summary_en": "Negative bias due to rising US Treasury yields, partially offset by AI semiconductor strength",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 40,
+          "name": "미 국채금리 상승 압력",
+          "name_en": "US Treasury Yield Rise",
+          "desc": "미10년 국채금리 5.05%(+2.66%), 미30년 국채금리 5.41%(+2.15%) 상승: 성장주 할인율 부담 지속",
+          "desc_en": "US 10-year Treasury yield at 5.05% (+2.66%), 30-year at 5.41% (+2.15%): Sustained discount rate pressure on growth stocks",
+          "category": "rates_treasury"
+        },
+        {
+          "score": 35,
+          "name": "WTI 원유 가격 상승",
+          "name_en": "WTI Crude Oil Price Increase",
+          "desc": "WTI 원유 86.13 USD (+4.53%) 상승: 인플레이션 압력 재점화 우려",
+          "desc_en": "WTI crude oil at 86.13 USD (+4.53%) rise: Concerns over re-igniting inflation pressure",
+          "category": "oil_energy"
+        },
+        {
+          "score": 25,
+          "name": "달러인덱스 강세",
+          "name_en": "Dollar Index Strength",
+          "desc": "달러인덱스 DXY 104.73 (+0.32%) 상승: 미국 수출 기업 실적 및 신흥국 자금 유출 우려",
+          "desc_en": "Dollar Index DXY at 104.73 (+0.32%) rise: Concerns for US export company earnings and emerging market capital outflow",
+          "category": "dollar_fx"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "지수는 상승: 재료 판정과 반대",
+          "name_en": "Indexes rose, against the read of the drivers",
+          "desc": "QQQ 정규장 +1.80%·시간외 -0.38%, SPY 정규장 +0.84%·시간외 -0.16%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
+          "desc_en": "QQQ regular session +1.80%, after hours -0.38%; SPY regular session +0.84%, after hours -0.16%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
+          "category": "other"
+        }
+      ],
+      "one_sided": {
+        "empty": "positive",
+        "why": "direction",
+        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
+        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
+        "floor": 0
+      },
+      "report": {
+        "overview": "- 시장 총평: 미 국채금리 상승 압력으로 인한 부정적 심리가 지배적인 하루 마감. AI 반도체 섹터의 강세가 일부 하방 압력을 상쇄했으나, 전반적인 시장 분위기는 침체.\n- 주요 하락 요인: 미 10년물 및 30년물 국채금리가 각각 5.05%, 5.41%로 급등하며 성장주 할인율에 대한 부담 가중.\n- 인플레이션 우려 재점화: WTI 원유 가격이 86.13달러로 4.53% 상승하며 인플레이션 압력 재점화에 대한 우려 확산.\n- 달러 강세 지속: 달러인덱스 DXY가 104.73으로 0.32% 상승하며 미국 수출 기업 실적 및 신흥국 자금 유출에 대한 우려 잔존.",
+        "positive": "- AI 반도체 섹터 강세: S&P 500과 Nasdaq 지수가 AI 관련 종목의 부활에 힘입어 상승 마감.",
+        "negative": "- 미 국채금리 상승 압력: 미 10년 국채금리가 5.05%(+2.66%), 미 30년 국채금리가 5.41%(+2.15%)로 크게 상승. 이는 성장주에 대한 할인율 부담을 가중시키고, 인플레이션 우려 및 연방준비제도(Fed)의 금리 인상 압력으로 작용.\n- WTI 원유 가격 상승: WTI 원유 가격이 86.13 USD (+4.53%)로 상승. 이는 인플레이션 압력 재점화에 대한 우려를 키우며 시장에 부정적인 영향을 미침.\n- 달러인덱스 강세: 달러인덱스 DXY가 104.73 (+0.32%)으로 상승. 강달러는 미국 수출 기업의 실적에 부정적인 영향을 미치고, 신흥국으로부터의 자금 유출 우려를 증대시켜 글로벌 금융 시장에 부담으로 작용.",
+        "mixed": "",
+        "watch": "- 미 국채금리 추이: 미 10년물 및 30년물 국채금리의 추가적인 상승 여부 확인. 금리 상승세가 지속될 경우 성장주 전반에 대한 할인율 부담이 심화될 가능성.\n- WTI 원유 가격 변동성: WTI 원유 가격의 추가 상승 또는 하락 여부 확인. 유가 변동은 인플레이션 기대치와 Fed의 통화 정책 결정에 중요한 영향을 미칠 수 있음.\n- 달러인덱스 움직임: 달러인덱스 DXY의 강세 지속 여부 확인. 달러 강세가 이어질 경우 미국 기업 실적 및 신흥국 시장에 대한 압박이 가중될 수 있음."
+      },
+      "report_at": "2026-12-02(수) 08:20 KST",
+      "price_check": {
+        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +1.80%·시간외 -0.38%, SPY 정규장 +0.84%·시간외 -0.16%). 지수를 움직인 원인은 확인되지 않았습니다.",
+        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +1.80%, after hours -0.38%; SPY regular session +0.84%, after hours -0.16%). No cause for the index move was identified."
+      }
+    },
+    {
       "id": "2026-12-02-07:00",
       "timestamp_kst": "2026-12-02(수) 07:00 KST",
       "key_event": {
@@ -549,60 +619,8 @@
         "watch": ""
       },
       "report_at": "2026-11-30(월) 21:50 KST"
-    },
-    {
-      "id": "2026-11-30-18:20",
-      "timestamp_kst": "2026-11-30(월) 18:20 KST",
-      "key_event": {
-        "name": "고용보고서 발표 대기",
-        "name_en": "Anticipation for Jobs Report",
-        "time": "12월 4일(금) 08:30 ET",
-        "why": "향후 Fed 통화정책 방향 결정, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
-        "why_en": "Key for Fed's monetary policy, increased market volatility (Dec 4 (Fri) 08:30 ET)"
-      },
-      "positive_total": 65,
-      "negative_total": 35,
-      "summary": "긍정 우위, 고용보고서 발표 대기",
-      "summary_en": "Positive sentiment prevails with strong tech pre-market, awaiting jobs report",
-      "positive_factors": [
-        {
-          "score": 65,
-          "name": "AI 섹터 투자 기대감 유지",
-          "name_en": "Sustained AI Sector Investment Optimism",
-          "desc": "Nvidia CEO Jensen Huang 워싱턴 방문 및 AI 관련 뉴스 지속, SOXX +2.52% 상승",
-          "desc_en": "Nvidia CEO Jensen Huang's Washington trip and ongoing AI news, SOXX up +2.52%",
-          "category": "ai_tech_valuation"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 35,
-          "name": "미 국채금리 상승 압력",
-          "name_en": "US Treasury Yields Upward Pressure",
-          "desc": "미10년 국채금리 4.94%(+1.82%), 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담",
-          "desc_en": "US 10-year Treasury yield at 4.94%(+1.82%), 30-year at 5.32%(+1.72%): Discount rate pressure on growth stocks",
-          "category": "rates_treasury"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "WTI 유가 소폭 상승",
-          "name_en": "WTI Crude Oil Slight Increase",
-          "desc": "WTI 원유 83.84(+0.91%) 상승: 인플레이션 압력 우려와 에너지 섹터 지지 상충",
-          "desc_en": "WTI crude oil up to 83.84(+0.91%): Conflicting views on inflation pressure and energy sector support",
-          "category": "oil_energy"
-        }
-      ],
-      "report": {
-        "overview": "- 총점: 긍정 65 대 부정 35로 긍정 우위의 시장 분위기 형성.\n- 주요 원인: AI 섹터 투자 기대감 지속과 반도체 관련 기업들의 강세가 긍정적인 시장 심리를 견인.\n- 하방 압력: 미 국채금리 상승 압력이 성장주 할인율 부담으로 작용하며 시장에 부정적인 영향을 미 미치는 상황.\n- 향후 전망: 다가오는 고용보고서 발표가 연준의 통화정책 방향을 결정할 핵심 변수로 작용하며 시장 변동성 확대 예상.",
-        "positive": "- AI 섹터 투자 기대감 유지: 엔비디아(Nvidia) CEO 젠슨 황의 워싱턴 방문 및 AI 관련 긍정적 뉴스 지속으로 AI 기술 투자 심리 강화. 필라델피아 반도체 지수(SOXX) 2.52% 상승하며 관련 섹터 강세 시현.\n- 기술 기업 회복세: 기술 기업들이 회복세를 이어가며 시장 전반의 상승을 주도하는 모습. 나스닥 선물 상승과 함께 시장 전반의 투자 심리 개선 확인.\n- 스마트 머니 유입: AI 섹터에 대한 기관 투자자들의 지속적인 관심과 자금 유입 시사.",
-        "negative": "- 미 국채금리 상승 압력: 미 10년 국채금리 4.94%(+1.82%), 미 30년 국채금리 5.32%(+1.72%) 상승. 이는 성장주에 대한 할인율 부담을 가중시켜 기술주 중심의 시장에 하방 압력으로 작용.\n- 연준의 인플레이션 우려: 연준 정책 입안자들이 인플레이션 광범위화 가능성을 주시하며 정책금리 인상 기조 유지 가능성 잔존. 10월 PCE 물가상승률(전년동월비) 3.84%로 전기 대비 0.18%p 상승하며 인플레이션 압력 지속.",
-        "mixed": "- WTI 유가 소폭 상승: WTI 원유 83.84(+0.91%) 상승. 이는 인플레이션 압력에 대한 우려를 높이는 동시에 에너지 섹터에 대한 지지 요인으로 작용하며 시장에 혼조세 제공.\n- 중동 공급 회복: 중동 지역의 원유 공급 회복세가 유가 상승 압력을 일부 완화하며, 유가가 5개월 만에 첫 월간 손실을 기록할 가능성 제기. 지정학적 요인과 공급 회복 간의 상충된 영향으로 유가 변동성 확대.",
-        "watch": "- 미 국채금리 추이: 미 10년 및 30년 국채금리의 추가적인 상승 여부 확인. 금리 상승은 성장주 할인율에 직접적인 영향을 미치므로 시장 전반의 투자 심리에 중요한 지표.\n- WTI 유가 변동성: WTI 유가의 추가적인 상승 또는 하락 여부 확인. 유가 변동은 인플레이션 압력과 에너지 섹터 실적에 영향을 미쳐 시장에 혼조세를 제공할 가능성."
-      },
-      "report_at": "2026-11-30(월) 18:20 KST"
     }
   ],
-  "updated_at": "2026-12-01T22:02:48Z",
+  "updated_at": "2026-12-01T23:21:32Z",
   "max_entries": 10
 }
