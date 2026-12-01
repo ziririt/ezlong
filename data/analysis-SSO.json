@@ -3,37 +3,37 @@
   "name": "S&P500 2X ETF",
   "assetType": "etf_leveraged",
   "market": "us",
-  "updatedAt": "2026-12-01T19:20:29.125Z",
-  "analysisAt": "2026-12-01T19:20:29.125Z",
+  "updatedAt": "2026-12-01T20:20:13.063Z",
+  "analysisAt": "2026-12-01T20:20:13.063Z",
   "analysisPreserved": false,
   "price": {
-    "current": 64,
-    "change": 1.26,
-    "changePct": 2.01,
+    "current": 63.946,
+    "change": 1.206,
+    "changePct": 1.92,
     "high52": 72.8,
     "low52": 48.63,
-    "pos52": 63.6,
+    "pos52": 63.4,
     "marketState": "REGULAR",
-    "quoteTime": 1796152821,
+    "quoteTime": 1796156399,
     "extPrice": null,
     "extChange": null,
     "extChangePct": null
   },
   "indicators": {
-    "sma20": 63.9015,
-    "sma50": 67.7654,
-    "sma100": 68.4471,
-    "sma200": 64.8982,
-    "rsi": 48.48,
+    "sma20": 63.8988,
+    "sma50": 67.7644,
+    "sma100": 68.4466,
+    "sma200": 64.898,
+    "rsi": 48.35,
     "macd": {
-      "macd": -1.829644,
-      "signal": -1.995626,
-      "histogram": 0.165982
+      "macd": -1.833912,
+      "signal": -1.996479,
+      "histogram": 0.162568
     },
     "bb": {
-      "upper": 70.4571,
-      "middle": 63.9015,
-      "lower": 57.3459,
+      "upper": 70.4543,
+      "middle": 63.8988,
+      "lower": 57.3433,
       "bandwidth": 0.2052
     },
     "adx": {
@@ -42,17 +42,17 @@
       "adx": 29.57,
       "status": "뚜렷한 추세"
     },
-    "atr": 2.4203
+    "atr": 2.4204
   },
   "levels": {
     "swingResistance": 68.35,
     "swingSupport": 63.91,
     "pivot": {
-      "pp": 63.14,
-      "r1": 70.92,
-      "r2": 77.83,
-      "s1": 56.23,
-      "s2": 48.45
+      "pp": 63.13,
+      "r1": 70.88,
+      "r2": 77.82,
+      "s1": 56.19,
+      "s2": 48.44
     }
   },
   "analysis": {
@@ -68,53 +68,53 @@
     "buyScore": 5,
     "scoreReason": "RSI 중립권 유지, MACD 개선 미흡",
     "scoreReasonEn": "RSI neutral zone, MACD weak improvement",
-    "rsiTrajectory": "40.1 → 48.5 (중립지속 중)",
-    "rsiTrajectoryEn": "40.1 → 48.5 (staying neutral)",
-    "macdTrajectory": "히스토 -0.7555 → 0.1660 (개선)",
-    "macdTrajectoryEn": "histo -0.7555 → 0.1660 (improving)",
-    "pricePattern": "횡보",
-    "pricePatternEn": "Sideways",
-    "volComment": "거래량비 0.37 (위축)",
+    "rsiTrajectory": "40.1 → 48.4 (과매도탈출)",
+    "rsiTrajectoryEn": "40.1 → 48.4 (exiting oversold)",
+    "macdTrajectory": "히스토 -0.7555 → 0.1626 (개선)",
+    "macdTrajectoryEn": "histogram -0.7555 → 0.1626 (improving)",
+    "pricePattern": "5일 고가 $64.00, 20일 고가 $70.06 → Lower High 패턴 형성",
+    "pricePatternEn": "5-day high $64.00, 20-day high $70.06 → Lower High pattern formation",
+    "volComment": "거래량비 0.41 (위축)",
     "bbPosition": "중단근처",
-    "reason": "RSI 48.5로 중립권 유지, 5일 전 40.1 대비 소폭 상승했으나 과매도 탈출 확신 부족. MACD 히스토그램은 -0.7555에서 0.1660으로 개선되었으나 여전히 음수 구간. 5일 평균 거래량 대비 비율 0.37로 위축된 거래량은 추세 전환 신뢰도 저하. SMA200 대비 현재가 -1.38%로 중립 구간.",
-    "reasonEn": "RSI at 48.5 remains in neutral zone, a slight rise from 40.1 five days ago but lacks conviction for oversold exit. MACD histogram improved from -0.7555 to 0.1660 but still negative. Volume ratio at 0.37, below 5-day average, indicates low conviction for trend change. Current price -1.38% vs SMA200, indicating neutral positioning.",
-    "entry": 64,
-    "stop": 56.23,
-    "target": 79.54,
-    "invalidation": 56.23,
+    "reason": "RSI 48.4로 중립권 유지, MACD 히스토그램 개선세 보이나 여전히 음수 구간. 5일 고가 $64.00이 20일 고가 $70.06 하회하며 Lower High 패턴 형성. 거래량 위축된 상태에서 방향성 부재로 관망.",
+    "reasonEn": "RSI at 48.4 remains in neutral territory, MACD histogram shows improvement but stays negative. A Lower High pattern is forming with the 5-day high at $64.00 below the 20-day high of $70.06. Lack of directional conviction with subdued volume warrants a wait-and-see approach.",
+    "entry": 63.95,
+    "stop": 56.19,
+    "target": 79.46,
+    "invalidation": 56.19,
     "weeklyConflict": "충돌 없음",
     "weeklyConflictEn": "No conflict",
-    "profitTarget1": 79.54,
-    "profitTarget2": 91.2,
-    "stopLoss": 56.23,
-    "narrative": "[추세 위치]\n· 현재가($64.00) vs SMA5($61.92)/SMA20($63.90)/SMA50($67.77): 단기·중기 추세 하회, 중기 추세 저항 구간\n· SMA100($68.45)/SMA200($64.90) 대비 위치: 중장기 추세 하회, 약세 압력 구간\n· 52주 위치(63.6%) + 현 가격대 역사적 중간 구간\n[모멘텀 지표]\n· RSI 궤적 (40.1→48.5): 중립 구간 지속, 과매도 탈출 신호 미약\n· MACD 히스토그램 궤적 (-0.7555→0.1660): 개선 중이나 음수 구간, 추세 전환 신호 미확인\n· 볼린저밴드 현재가 위치 (중단 $63.90): 중단 부근 횡보, 밴드폭 20.52%로 보통 수준\n[지지·저항 구조]\n· 스윙 지지선 ($63.91): SMA20 및 볼린저밴드 중단 기반\n· 스윙 저항선 ($68.35): SMA50 기반, 돌파 시 중기 추세 전환 기대\n· 5일/20일 고가·저가 패턴 (횡보): 방향성 부재, 추세 전환 신호 없음\n[거래량·결론]\n· 거래량 비율 (0.37배): 위축된 거래량, 움직임의 신뢰도 저하\n· 현 구간 진단 (축적구간): 뚜렷한 방향성 부재, 관망 조건 유지",
-    "narrativeEn": "[Trend Position]\n· Current Price($64.00) vs SMA5($61.92)/SMA20($63.90)/SMA50($67.77): Below short/mid-term trends, facing resistance at mid-term trend\n· Position vs SMA100($68.45)/SMA200($64.90): Below long-term trends, indicating bearish pressure\n· 52-week position (63.6%) + Historically mid-range price level\n[Momentum Indicators]\n· RSI Trajectory (40.1→48.5): Staying in neutral zone, weak signal for oversold exit\n· MACD Histogram Trajectory (-0.7555→0.1660): Improving but still negative, trend reversal signal unconfirmed\n· Bollinger Band Current Price Position (Mid-band $63.90): Sideways near mid-band, bandwidth at 20.52% is moderate\n[Support & Resistance]\n· Swing Support ($63.91): Based on SMA20 and Bollinger Band mid-band\n· Swing Resistance ($68.35): Based on SMA50, potential for mid-term trend reversal upon breakout\n· 5-day/20-day High/Low Pattern (Sideways): Lack of direction, no trend reversal signal\n[Volume & Conclusion]\n· Volume Ratio (0.37x): Contracted volume, low conviction in price movement\n· Current Phase Diagnosis (Accumulation Phase): No clear direction, maintaining wait-and-see conditions",
-    "patternNote": "5일 고가/저가 패턴 및 볼린저밴드 중단 부근 횡보 구간 확인",
-    "patternNoteEn": "Confirmed sideways range near 5-day high/low and Bollinger Band mid-band",
+    "profitTarget1": 79.46,
+    "profitTarget2": 91.09,
+    "stopLoss": 56.19,
+    "narrative": "[추세 위치]\n· 현재가($63.95) vs SMA5($61.91)/SMA20($63.90)/SMA50($67.76): 단기 추세 상회, 중기 추세 하회 진단\n· SMA100($68.45)/SMA200($64.90) 대비 위치: 중장기 추세 약세 압력\n· 52주 위치(63.4%) + 현 가격대 역사적 중간 수준\n[모멘텀 지표]\n· RSI 40.1 → 48.4 (과매도탈출): 약한 회복세 확인\n· MACD 히스토그램 -0.7555 → 0.1626 (개선): 바닥 다지기 가능성 시사\n· 볼린저밴드 현재가 위치 (중단 $63.90): 밴드폭 20.52%로 변동성 보통 수준\n[지지·저항 구조]\n· 스윙 지지선 ($63.91): SMA20 및 피벗 PP 기반\n· 스윙 저항선 ($68.35): SMA50 및 52주 고가 부근\n· 5일/20일 고가·저가 패턴 (Lower High): 약세 신호 확인\n[거래량·결론]\n· 거래량 비율 (0.41배): 움직임의 신뢰도 위축\n· 현 구간 진단 (축적구간): 방향성 부재로 관망 조건",
+    "narrativeEn": "[Trend Position]\n· Current price($63.95) vs SMA5($61.91)/SMA20($63.90)/SMA50($67.76): Short-term trend above, mid-term trend below.\n· Position vs SMA100($68.45)/SMA200($64.90): Mid-to-long term trend under bearish pressure.\n· 52-week position (63.4%) + Current price level historically mid-range.\n[Momentum Indicators]\n· RSI 40.1 → 48.4 (exiting oversold): Weak recovery observed.\n· MACD histogram -0.7555 → 0.1626 (improving): Suggests potential bottoming.\n· Bollinger Band current price position (Mid-band $63.90): Bandwidth 20.52%, indicating moderate volatility.\n[Support & Resistance Structure]\n· Swing support ($63.91): Based on SMA20 and Pivot PP.\n· Swing resistance ($68.35): Near SMA50 and 52-week highs.\n· 5-day/20-day high/low pattern (Lower High): Bearish signal confirmed.\n[Volume & Conclusion]\n· Volume ratio (0.41x): Reduced confidence in price movement.\n· Current phase diagnosis (Accumulation phase): Wait-and-see conditions due to lack of direction.",
+    "patternNote": "5일 고가 $64.00이 20일 고가 $70.06 하회하며 Lower High 패턴 형성, 약세 전환 신호.",
+    "patternNoteEn": "The 5-day high of $64.00 is below the 20-day high of $70.06, forming a Lower High pattern, signaling a potential bearish shift.",
     "keyPoints": [
-      "RSI 40.1→48.5 중립권 유지, 과매도 탈출 신호 미약",
-      "MACD 히스토그램 -0.7555→0.1660 개선, 음수 구간 지속",
-      "거래량비 0.37로 위축, 추세 전환 신뢰도 저하"
+      "RSI 48.4로 중립권 유지, 과매도 구간 탈출 후 횡보 지속.",
+      "MACD 히스토그램 개선세 보이나 여전히 음수 구간, 추세 전환 신호 미약.",
+      "5일 고가 $64.00이 20일 고가 $70.06 하회하며 Lower High 패턴 형성."
     ],
     "keyPointsEn": [
-      "RSI 40.1→48.5 stays neutral, weak oversold exit signal",
-      "MACD histogram -0.7555→0.1660 improves but remains negative",
-      "Volume ratio 0.37 contracted, lowering trend change conviction"
+      "RSI at 48.4 holds neutral, continuing sideways movement after exiting oversold.",
+      "MACD histogram shows improvement but remains negative, signaling a weak trend reversal.",
+      "The 5-day high of $64.00 is below the 20-day high of $70.06, forming a Lower High pattern."
     ],
-    "riskNote": "ADX 29.6로 뚜렷한 추세 형성 중이나, -DI(36.4)가 +DI(20.7) 대비 우위로 하락 압력 잔존",
-    "riskNoteEn": "ADX at 29.6 indicates a clear trend forming, but -DI (36.4) is stronger than +DI (20.7), suggesting residual downward pressure",
-    "continuity": "직전 3거래일 연속 관망 판독 유지. 금일 RSI 40.1→48.5 상승 및 MACD 히스토그램 -0.7555→0.1660 개선으로 매수 점수 5점 유지, 관망 판정 지속.",
-    "continuityEn": "The wait-and-see read has now held for 3 consecutive sessions. Today's RSI rise from 40.1 to 48.5 and MACD histogram improvement from -0.7555 to 0.1660 maintain a buy score of 5, continuing the wait-and-see stance.",
+    "riskNote": "거래량 위축된 상태에서 Lower High 패턴 형성, 방향성 부재로 인한 되돌림 가능성.",
+    "riskNoteEn": "Lower High pattern formation amidst subdued volume carries a risk of retracement due to lack of directional conviction.",
+    "continuity": "직전 2거래일 연속 관망 판독 유지. 금일 RSI 40.1→48.4 상승 및 MACD 히스토그램 -0.7555→0.1626 개선으로 매수 점수 5점 유지, 관망 판독 지속.",
+    "continuityEn": "The wait-and-see stance has been maintained for the past 2 sessions. Today's RSI rise from 40.1 to 48.4 and MACD histogram improvement from -0.7555 to 0.1626 maintain a buy score of 5, continuing the wait-and-see read.",
     "confluenceChecklist": {
       "volumeConfirmed": false,
       "resistanceReclaimed": false,
       "adxLowRisk": true,
       "higherTimeframeAligned": false,
-      "oversoldExtremeOrigin": false,
-      "score": "1/5",
-      "verdict": "위장 가능성: 신중 필요"
+      "oversoldExtremeOrigin": true,
+      "score": "2/5",
+      "verdict": "초기 단계: 확인 관문 남음"
     },
     "levelsAdjusted": true,
-    "levelsAdjustedReason": "손익비 1.00 < 1.5"
+    "levelsAdjustedReason": "손익비 1.00 < 1.5 · 손절폭 ATR 1.00배 < 1"
   }
 }
