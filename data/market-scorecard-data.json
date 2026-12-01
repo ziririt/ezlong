@@ -1,6 +1,60 @@
 {
   "entries": [
     {
+      "id": "2026-12-01-11:50",
+      "timestamp_kst": "2026-12-01(화) 11:50 KST",
+      "key_event": {
+        "name": "Fed 금리 인상 가능성 잔존",
+        "name_en": "Lingering Fed Rate Hike Possibility",
+        "time": "11월 30일 정규장 마감 기준",
+        "why": "선물 시장 12월 9일 Fed 금리 인상 확률 100% 반영: 인플레이션 우려 지속 및 금리 인상 압력",
+        "why_en": "Futures market reflects 100% probability of Fed rate hike on Dec 9: persistent inflation concerns and rate hike pressure"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "Fed 금리 인상 가능성 잔존으로 부정 우위",
+      "summary_en": "Negative bias on Lingering Fed Rate Hike Possibility",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 65,
+          "name": "Fed 금리 인상 가능성 잔존",
+          "name_en": "Lingering Fed Rate Hike Possibility",
+          "desc": "선물 시장 12월 9일 Fed 금리 인상 확률 100% 반영: 인플레이션 우려 지속 및 금리 인상 압력",
+          "desc_en": "Futures market reflects 100% probability of Fed rate hike on Dec 9: persistent inflation concerns and rate hike pressure",
+          "category": "fed_policy"
+        },
+        {
+          "score": 35,
+          "name": "마이클 버리 엔비디아 리스크 경고",
+          "name_en": "Michael Burry Warns of Nvidia Risk",
+          "desc": "마이클 버리, AI 칩 대여 가격 40% 하락 보고 후 엔비디아 주식 리스크 지적: AI 섹터 밸류에이션 부담",
+          "desc_en": "Michael Burry points out Nvidia stock risk after report of 40% drop in AI chip rental prices: AI sector valuation pressure",
+          "category": "ai_tech_valuation"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "지수는 상승: 재료 판정과 반대",
+          "name_en": "Indexes rose, against the read of the drivers",
+          "desc": "QQQ 정규장 +1.10%·시간외 +0.10%, SPY 정규장 +0.63%·시간외 +0.12%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
+          "desc_en": "QQQ regular session +1.10%, after hours +0.10%; SPY regular session +0.63%, after hours +0.12%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
+          "category": "other"
+        }
+      ],
+      "one_sided": {
+        "empty": "positive",
+        "why": "direction",
+        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
+        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
+        "floor": 0
+      },
+      "price_check": {
+        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +1.10%·시간외 +0.10%, SPY 정규장 +0.63%·시간외 +0.12%). 지수를 움직인 원인은 확인되지 않았습니다.",
+        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +1.10%, after hours +0.10%; SPY regular session +0.63%, after hours +0.12%). No cause for the index move was identified."
+      }
+    },
+    {
       "id": "2026-12-01-08:20",
       "timestamp_kst": "2026-12-01(화) 08:20 KST",
       "key_event": {
@@ -584,92 +638,8 @@
         "watch": "- 미 국채금리 추이: 미 10년 국채금리의 추가 상승 여부 확인, 성장주 전반의 투자 심리에 지속적인 영향 예상.\n- 달러인덱스 DXY 추이: 달러 강세가 지속될 경우 미국 수출 기업 실적에 대한 부정적 전망 심화, 약세 전환 시 수출 기업에 긍정적 영향.\n- VIX 공포지수 추이: VIX 지수의 추가 하락 또는 반등 여부 확인, 시장의 전반적인 위험 선호 심리 변화를 가늠하는 지표."
       },
       "report_at": "2026-11-29(일) 23:20 KST"
-    },
-    {
-      "id": "2026-11-29-21:50",
-      "timestamp_kst": "2026-11-29(일) 21:50 KST",
-      "key_event": {
-        "name": "고용보고서 발표 대기",
-        "name_en": "Anticipation of Jobs Report",
-        "time": "12월 4일(금) 08:30 ET",
-        "why": "향후 Fed 통화정책 방향, 시장 변동성 확대 (12월 4일(금) 08:30 ET)",
-        "why_en": "Future Fed policy direction, increased market volatility (Dec 4 (Fri) 08:30 ET)"
-      },
-      "positive_total": 0,
-      "negative_total": 100,
-      "summary": "미 국채금리 상승 압력으로 부정 우위, 고용보고서 발표 대기",
-      "summary_en": "Negative sentiment prevails due to rising US Treasury yields, awaiting jobs report",
-      "positive_factors": [],
-      "negative_factors": [
-        {
-          "score": 45,
-          "name": "미 국채금리 상승 압력",
-          "name_en": "Upward Pressure on US Treasury Yields",
-          "desc": "미10년 국채금리 4.94%(+1.82%) 상승, 미30년 국채금리 5.32%(+1.72%) 상승: 성장주 할인율 부담 지속",
-          "desc_en": "US 10-year Treasury yield rose to 4.94% (+1.82%), 30-year yield to 5.32% (+1.72%): continued pressure on growth stock valuations",
-          "category": "rates_treasury"
-        },
-        {
-          "score": 30,
-          "name": "AI 섹터 밸류에이션 경계",
-          "name_en": "AI Sector Valuation Caution",
-          "desc": "일부 전문가, AI 관련 기업 밸류에이션에 대한 경계 지속: Nvidia 등 주요 AI 관련주에 대한 상반된 시각",
-          "desc_en": "Some experts maintain caution on AI-related company valuations: mixed views on key AI stocks like Nvidia",
-          "category": "ai_tech_valuation"
-        },
-        {
-          "score": 25,
-          "name": "달러 강세 지속",
-          "name_en": "Continued Dollar Strength",
-          "desc": "달러인덱스 DXY 104.03(+0.35%) 상승: 수출 기업 실적 및 신흥국 자금 유출 우려",
-          "desc_en": "Dollar Index DXY rose to 104.03 (+0.35%): concerns over export company earnings and emerging market capital outflow",
-          "category": "dollar_fx"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "지수는 상승: 재료 판정과 반대",
-          "name_en": "Indexes rose, against the read of the drivers",
-          "desc": "QQQ 정규장 +2.69%, SPY 정규장 +1.62%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
-          "desc_en": "QQQ regular session +2.69%; SPY regular session +1.62%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
-          "category": "other"
-        },
-        {
-          "name": "고용보고서 발표 대기",
-          "name_en": "Anticipation of Jobs Report",
-          "desc": "12월 4일(금) 08:30 ET 발표될 고용보고서에 대한 기대와 불확실성 공존: Fed 통화정책 방향에 주요 영향",
-          "desc_en": "Mixed expectations and uncertainty surrounding the jobs report to be released on Dec 4 (Fri) 08:30 ET: significant impact on Fed monetary policy direction",
-          "category": "macro_data"
-        },
-        {
-          "name": "WTI 유가 하락",
-          "name_en": "WTI Oil Price Decline",
-          "desc": "WTI 원유 83.08(-0.72%) 하락: 인플레이션 완화 기대와 글로벌 수요 둔화 우려 상존",
-          "desc_en": "WTI crude oil declined to 83.08 (-0.72%): lingering expectations of inflation easing alongside concerns of global demand slowdown",
-          "category": "oil_energy"
-        }
-      ],
-      "one_sided": {
-        "empty": "positive",
-        "why": "direction",
-        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
-        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
-        "floor": 0
-      },
-      "price_check": {
-        "note": "시세 대조: 확인된 재료는 부정 쪽뿐이지만 지수는 반대로 움직였습니다(QQQ 정규장 +2.69%, SPY 정규장 +1.62%). 지수를 움직인 원인은 확인되지 않았습니다.",
-        "note_en": "Price check: the only confirmed drivers are bearish, but the indexes moved the other way (QQQ regular session +2.69%; SPY regular session +1.62%). No cause for the index move was identified."
-      },
-      "report": {
-        "overview": "- 총점: 미 국채금리 상승 압력과 AI 섹터 밸류에이션 경계, 달러 강세 지속으로 부정적 요인이 우세하여 총점 긍정 0 대 부정 100으로 마감.\n- 주요 원인: 미 국채금리 상승 압력으로 성장주 할인율 부담이 가중되고, AI 관련 기업의 밸류에이션에 대한 경계심이 지속되는 상황.\n- 시장 반응: 부정적 재료가 많았음에도 불구하고 QQQ +2.69%, SPY +1.62% 상승하며 지수는 반대로 움직였으나, 뚜렷한 원인은 확인되지 않음.\n- 향후 전망: 12월 4일(금) 08:30 ET에 발표될 고용보고서가 향후 Fed 통화정책 방향과 시장 변동성 확대에 주요 영향을 미칠 것으로 예상.",
-        "positive": "- 지수 상승: 부정적 재료가 많았음에도 불구하고 나스닥 100 추종 ETF(QQQ)가 정규장 +2.69%, S&P 500 추종 ETF(SPY)가 정규장 +1.62% 상승하며 시장 전반의 회복세를 보임. 이는 기술주 중심의 시장 회복세에 대한 기대감과 함께, 일부 투자자들의 낙관적인 심리가 반영된 결과로 풀이.",
-        "negative": "- 미 국채금리 상승 압력: 미 10년 국채금리가 4.94%(+1.82%) 상승하고 미 30년 국채금리가 5.32%(+1.72%) 상승하며 성장주에 대한 할인율 부담이 지속. 이는 연방기금 실효금리 3.88%와 10년 기대인플레이션 2.15%를 고려할 때, 시장의 금리 인상 우려가 여전히 존재함을 시사.\n- AI 섹터 밸류에이션 경계: 일부 전문가들이 AI 관련 기업의 밸류에이션에 대한 경계심을 지속적으로 표명. 엔비디아(Nvidia) 등 주요 AI 관련주에 대한 상반된 시각이 존재하며, '빅 쇼트' 투자자 스티브 아이스만(Steve Eisman)은 S&P 500에 투자할 경우 자금의 60%가 AI 관련 기업에 할당될 수 있다고 언급하며 밸류에이션 거품 가능성을 경고.\n- 달러 강세 지속: 달러인덱스 DXY가 104.03(+0.35%) 상승하며 달러 강세가 지속. 이는 미국 수출 기업의 실적에 부정적인 영향을 미치고, 신흥국으로부터의 자금 유출 우려를 증대시키는 요인으로 작용.",
-        "mixed": "- 고용보고서 발표 대기: 12월 4일(금) 08:30 ET에 발표될 11월 고용보고서에 대한 기대와 불확실성이 공존. 실업률 4.10%(-0.10%p 전기대비)로 견조한 고용 시장이 유지되고 있으나, 고용보고서 결과에 따라 연방준비제도(Fed)의 통화정책 방향이 결정될 수 있어 시장 변동성 확대 가능성 잔존.\n- WTI 유가 하락: WTI 원유 가격이 83.08(-0.72%) 하락하며 인플레이션 완화 기대와 글로벌 수요 둔화 우려가 상존. 중동 지역의 공급 회복 가능성과 OPEC+의 생산량 조정 불확실성이 유가에 복합적으로 작용.",
-        "watch": "- 미 국채금리 추이: 미 10년 및 30년 국채금리의 지속적인 상승 또는 하락 여부가 성장주를 포함한 전체 시장의 밸류에이션에 미치는 영향을 주시.\n- 달러인덱스(DXY) 변동: 달러인덱스 DXY의 추가적인 강세 또는 약세 전환 여부가 수출 기업 실적 및 신흥국 자금 흐름에 미치는 영향을 확인."
-      },
-      "report_at": "2026-11-30(월) 18:20 KST"
     }
   ],
-  "updated_at": "2026-11-30T23:21:46Z",
+  "updated_at": "2026-12-01T02:51:50Z",
   "max_entries": 10
 }
