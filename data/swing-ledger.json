@@ -4,21 +4,9 @@
   "exposure": 0.2,
   "initDay": "2026-07-30",
   "target": 0.2,
-  "targetWhy": "stop",
-  "lastDay": "2026-11-30",
+  "targetWhy": "lifeline",
+  "lastDay": "2026-12-01",
   "history": [
-   {
-    "d": "2026-09-04",
-    "price": 718.96,
-    "buy": 59,
-    "sell": 29,
-    "gear": 3,
-    "dev": 9.47,
-    "target": 1.0,
-    "expo": 1.0,
-    "act": "WAIT",
-    "st": "hold"
-   },
    {
     "d": "2026-09-08",
     "price": 720.19,
@@ -733,13 +721,26 @@
     "act": "WAIT",
     "why": "stop",
     "st": "risk_off"
+   },
+   {
+    "d": "2026-12-01",
+    "price": 670.01,
+    "buy": 55,
+    "sell": 30,
+    "gear": 2,
+    "dev": -1.96,
+    "target": 0.2,
+    "expo": 0.2,
+    "act": "WAIT",
+    "why": "lifeline",
+    "st": "wait"
    }
   ],
   "reboundWatch": null,
-  "stanceStreak": 6,
-  "lastStance": "risk_off",
-  "changedDay": "2026-11-20",
-  "daysSince": 10,
+  "stanceStreak": 1,
+  "lastStance": "wait",
+  "changedDay": "2026-12-01",
+  "daysSince": 11,
   "lastAction": {
    "day": "2026-11-13",
    "type": "TRIM",
@@ -753,10 +754,10 @@
     "note": "하락 추세 목표 비중 0.00 -> 0.20 (오너 결정). 11-18 의 0.2 -> 0.0 축소 기록을 새 규칙에 맞춰 0.2 유지로 정정."
    }
   ],
-  "stopped": true
+  "stopped": false
  },
  "llmCalls": {
-  "date": "2026-12-01",
-  "calls": 3
+  "date": "2026-12-02",
+  "calls": 1
  }
 }
