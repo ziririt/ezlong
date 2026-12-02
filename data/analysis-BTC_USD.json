@@ -3,56 +3,56 @@
   "name": "비트코인",
   "assetType": "crypto",
   "market": "us",
-  "updatedAt": "2026-12-02T10:17:52.988Z",
-  "analysisAt": "2026-12-02T10:17:52.988Z",
+  "updatedAt": "2026-12-02T11:43:52.409Z",
+  "analysisAt": "2026-12-02T11:43:52.409Z",
   "analysisPreserved": false,
   "price": {
-    "current": 59575.05,
-    "change": -46.532,
-    "changePct": -0.08,
+    "current": 59802.05,
+    "change": 180.468,
+    "changePct": 0.3,
     "high52": 97860.6,
     "low52": 55149.566,
-    "pos52": 10.4,
+    "pos52": 10.9,
     "marketState": "PRE",
-    "quoteTime": 1796206660,
+    "quoteTime": 1796211821,
     "extPrice": null,
     "extChange": null,
     "extChangePct": null
   },
   "indicators": {
-    "sma20": 61604.3736,
-    "sma50": 71922.6974,
-    "sma100": 76513.7301,
-    "sma200": 71310.9794,
-    "rsi": 28.61,
+    "sma20": 61615.7236,
+    "sma50": 71927.2374,
+    "sma100": 76516.0001,
+    "sma200": 71312.1144,
+    "rsi": 29.72,
     "macd": {
-      "macd": -3646.822241,
-      "signal": -4090.062822,
-      "histogram": 443.240581
+      "macd": -3628.713979,
+      "signal": -4086.441169,
+      "histogram": 457.72719
     },
     "bb": {
-      "upper": 66655.3909,
-      "middle": 61604.3736,
-      "lower": 56553.3563,
-      "bandwidth": 0.164
+      "upper": 66649.4403,
+      "middle": 61615.7236,
+      "lower": 56582.0069,
+      "bandwidth": 0.1634
     },
     "adx": {
-      "plusDI": 12.72,
-      "minusDI": 29.26,
+      "plusDI": 12.71,
+      "minusDI": 29.24,
       "adx": 47.61,
       "status": "뚜렷한 추세"
     },
-    "atr": 2634.3155
+    "atr": 2636.397
   },
   "levels": {
     "swingResistance": 65401.6914,
     "swingSupport": 59108.918,
     "pivot": {
-      "pp": 62051.05,
-      "r1": 68952.53,
-      "r2": 78330.01,
-      "s1": 52673.57,
-      "s2": 45772.08
+      "pp": 62126.72,
+      "r1": 69103.87,
+      "r2": 78405.68,
+      "s1": 52824.9,
+      "s2": 45847.75
     }
   },
   "analysis": {
@@ -68,43 +68,43 @@
     "buyScore": 4,
     "scoreReason": "RSI 과매도 구간 진입, MACD 개선 미흡",
     "scoreReasonEn": "RSI entering oversold, MACD improvement lacking",
-    "rsiTrajectory": "26.9 → 28.6 (과매도탈출)",
-    "rsiTrajectoryEn": "26.9 → 28.6 (exiting oversold)",
-    "macdTrajectory": "히스토 27.3086 → 443.2406 (개선)",
-    "macdTrajectoryEn": "histo 27.3086 → 443.2406 (improving)",
-    "pricePattern": "5일 저가($57,809.56) > 20일 저가($55,149.57) * 1.005 → Higher Low 회복 신호",
-    "pricePatternEn": "5-day low ($57,809.56) > 20-day low ($55,149.57) * 1.005 → Higher Low recovery signal",
-    "volComment": "거래량비 1.02 (정상)",
+    "rsiTrajectory": "26.9 → 29.7 (과매도 구간 진입)",
+    "rsiTrajectoryEn": "26.9 → 29.7 (entering oversold territory)",
+    "macdTrajectory": "히스토 27.3086 → 457.7272 (개선)",
+    "macdTrajectoryEn": "histo 27.3086 → 457.7272 (improving)",
+    "pricePattern": "5일 저가($57,809.56) < 20일 저가($55,149.57) * 1.005 → Lower Low → 약화 신호",
+    "pricePatternEn": "5-day low ($57,809.56) < 20-day low ($55,149.57) * 1.005 → Lower Low → weakening signal",
+    "volComment": "거래량비 1.01 (정상)",
     "bbPosition": "하단근처",
-    "reason": "3거래일 연속 관망 유지. RSI는 과매도 구간 진입했으나, MACD 히스토그램 개선세가 미흡하여 추세 전환 신호로 보기 어렵다. 5일 저가가 20일 저가 대비 높아 Higher Low 패턴이 형성되었으나, 아직 52주 저점($55,149.57) 부근이라 추가 하락 가능성도 존재한다. ATR 대비 손절폭 1.3배($3,437.62) 설정 시 진입가 $59,575.05 대비 손절가 $56,137.43, 목표가 $65,401.69 설정 가능.",
-    "reasonEn": "3 consecutive sessions of wait-and-see maintained. RSI has entered oversold territory, but MACD histogram improvement is insufficient to signal a trend reversal. The 5-day low is higher than the 20-day low, forming a Higher Low pattern, but it is still near the 52-week low ($55,149.57), leaving room for further decline. With a stop loss of 1.3x ATR ($3,437.62), entry at $59,575.05 implies a stop loss at $56,137.43 and a target at $65,401.69.",
-    "entry": 59575.05,
-    "stop": 56137.43,
-    "target": 65401.69,
-    "invalidation": 55149.57,
-    "weeklyConflict": "주봉 RSI 34.2, MACD 히스토그램 -2157.8574로 약세 구간이나, 일봉 RSI 과매도 진입으로 인한 반등 가능성 고려하여 일봉 신호 우선.",
-    "weeklyConflictEn": "Weekly RSI at 34.2 and MACD histogram at -2157.8574 indicate a weak zone, but prioritizing the daily signal due to RSI entering oversold territory for a potential bounce.",
-    "profitTarget1": 65401.69,
-    "profitTarget2": 69771.67,
-    "stopLoss": 56137.43,
-    "narrative": "[추세 위치]\n· 현재가($59,575.05) vs SMA5($59,602.64)/SMA20($61,604.37)/SMA50($71,922.7): 단기 하회, 중기 하회, 장기 하회\n· SMA100($76,513.73)/SMA200($71,310.98) 대비 위치: 중장기 추세 약세\n· 52주 위치(10.4%) + 현 가격대 역사적 저점 부근\n[모멘텀 지표]\n· RSI 궤적 (26.9→28.6): 과매도 구간 탈출 시도, 방향성 회복 기대\n· MACD 히스토그램 궤적 (27.3086→443.2406): 개선세 확인, 약세 전환 신호는 미흡\n· 볼린저밴드 현재가 위치 (하단 $56,553.36): 하단 접근 구간, 밴드폭 16.40%로 변동성 확대 가능성\n[지지·저항 구조]\n· 스윙 지지선 ($59,108.92): 52주 저점($55,149.57)과 가까운 주요 지지선\n· 스윙 저항선 ($65,401.69): 돌파 시 단기 추세 전환 가능성\n· 5일/20일 고가·저가 패턴 (Higher Low): 회복 신호, 추세 전환 가능성 탐색\n[거래량·결론]\n· 거래량 비율 (1.02배): 움직임의 신뢰도 정상 수준\n· 현 구간 진단 (축적구간): 관망하며 지표 변화 확인 필요",
-    "narrativeEn": "[Trend Position]\n· Current price ($59,575.05) vs SMA5 ($59,602.64) / SMA20 ($61,604.37) / SMA50 ($71,922.7): below short-term, below mid-term, below long-term\n· Position relative to SMA100 ($76,513.73) / SMA200 ($71,310.98): mid-to-long term trend weak\n· 52-week position (10.4%) + current price range near historical lows\n[Momentum Indicators]\n· RSI trajectory (26.9→28.6): attempting to exit oversold territory, expecting directional recovery\n· MACD histogram trajectory (27.3086→443.2406): improvement confirmed, insufficient for bearish reversal signal\n· Bollinger Band current price position (Lower Band $56,553.36): approaching lower band, 16.40% band width suggests potential for increased volatility\n[Support & Resistance Structure]\n· Swing Support ($59,108.92): key support near 52-week low ($55,149.57)\n· Swing Resistance ($65,401.69): potential for short-term trend reversal upon breakout\n· 5-day/20-day High/Low Pattern (Higher Low): recovery signal, exploring potential trend reversal\n[Volume & Conclusion]\n· Volume Ratio (1.02x): normal confidence level for price movement\n· Current phase diagnosis (Accumulation Phase): need to observe indicator changes while waiting",
-    "patternNote": "5일 저가가 20일 저가 대비 높아지며 Higher Low 패턴 형성, 회복 국면 진입 가능성 탐색 구간.",
-    "patternNoteEn": "The 5-day low is rising relative to the 20-day low, forming a Higher Low pattern, indicating a phase of exploration for potential recovery.",
+    "reason": "3거래일 연속 관망 유지. RSI는 과매도 구간 진입했으나 MACD 히스토그램 개선은 미흡한 상태. 5일 저가가 20일 저가보다 낮아 Lower Low 패턴으로 약세 신호가 강화됨. 현재가($59,802.05)는 스윙 지지선($59,108.92)에 근접하여 추가 하락 시 위험 구간 진입.",
+    "reasonEn": "Maintaining a wait-and-see stance for 3 consecutive trading days. RSI has entered oversold territory, but MACD histogram improvement remains insufficient. The 5-day low is lower than the 20-day low, reinforcing a bearish signal with a Lower Low pattern. The current price ($59,802.05) is approaching the swing support ($59,108.92), entering a risk zone if it falls further.",
+    "entry": 59802.05,
+    "stop": 52824.9,
+    "target": 73756.35,
+    "invalidation": 52824.9,
+    "weeklyConflict": "주봉 ADX 26.4로 뚜렷한 추세이나, 일봉 ADX 47.6은 과열 구간 경계. 주봉 RSI 34.3, 일봉 RSI 29.7로 둘 다 과매도 구간.",
+    "weeklyConflictEn": "Weekly ADX at 26.4 indicates a clear trend, but daily ADX at 47.6 borders on overheated territory. Both weekly RSI at 34.3 and daily RSI at 29.7 are in oversold zones.",
+    "profitTarget1": 73756.35,
+    "profitTarget2": 84222.08,
+    "stopLoss": 52824.9,
+    "narrative": "[추세 위치]\n· 현재가($59,802.05) vs SMA5($59,648.04)/SMA20($61,615.72)/SMA50($71,927.24): SMA5 상회, SMA20/50 하회, 단기 반등 시도 중이나 중기 추세 약세\n· SMA100($76,516)/SMA200($71,312.11) 대비 위치: 중장기 추세 하회, 약세 강도 유지\n· 52주 위치(10.9%) + 현 가격대 역사적 저점 부근 위치\n[모멘텀 지표]\n· RSI 궤적 (26.9→29.7): 과매도 구간 진입, 약한 반등 신호\n· MACD 히스토그램 궤적 (27.3086→457.7272): 개선 중, 바닥 다지기 가능성 시사\n· 볼린저밴드 현재가 위치 (하단 $56,582.01, 중단 $61,615.72): 하단 접근 구간, 밴드폭 16.34%로 변동성 유지\n[지지·저항 구조]\n· 스윙 지지선 ($59,108.92): 현재가 근접, 지지력 테스트 구간\n· 스윙 저항선 ($65,401.69): 돌파 시 추세 전환 기대\n· 5일 고가($61,417.13)/저가($57,809.56), 20일 고가($71,428.53)/저가($55,149.57): 5일 저가가 20일 저가보다 낮아 Lower Low 패턴, 약세 추세 지속\n[거래량·결론]\n· 거래량 비율 (1.01배): 정상 수준, 움직임의 신뢰도 보통\n· 현 구간 진단 (축적구간): RSI 과매도 탈출 및 MACD 개선 신호 있으나, Lower Low 패턴으로 인해 매수 진입은 신중, 관망 유지 조건",
+    "narrativeEn": "[Trend Position]\n· Current price ($59,802.05) vs SMA5 ($59,648.04)/SMA20 ($61,615.72)/SMA50 ($71,927.24): Above SMA5, below SMA20/50, attempting short-term rebound but mid-term trend is weak\n· Position vs SMA100 ($76,516)/SMA200 ($71,312.11): Below mid-to-long term trend, maintaining bearish strength\n· 52-week position (10.9%) + Current price range near historical lows\n[Momentum Indicators]\n· RSI trajectory (26.9→29.7): Entering oversold territory, weak rebound signal\n· MACD histogram trajectory (27.3086→457.7272): Improving, suggesting potential bottoming\n· Bollinger Band current price position (Lower $56,582.01, Middle $61,615.72): Approaching lower band, band width at 16.34% indicating sustained volatility\n[Support & Resistance Structure]\n· Swing support ($59,108.92): Close to current price, testing support level\n· Swing resistance ($65,401.69): Breakout expected to signal trend reversal\n· 5-day high ($61,417.13)/low ($57,809.56), 20-day high ($71,428.53)/low ($55,149.57): 5-day low below 20-day low, Lower Low pattern, bearish trend continuation\n[Volume & Conclusion]\n· Volume ratio (1.01x): Normal level, moderate confidence in price movement\n· Current phase diagnosis (Accumulation phase): While RSI shows signs of exiting oversold and MACD is improving, the Lower Low pattern warrants caution for entry; maintaining a wait-and-see approach.",
+    "patternNote": "5일 저가가 20일 저가보다 낮아 Lower Low 패턴으로 약세 추세 지속 확인.",
+    "patternNoteEn": "The 5-day low is lower than the 20-day low, confirming a Lower Low pattern and continuation of the bearish trend.",
     "keyPoints": [
-      "RSI 과매도 구간 진입 후 회복 시도, 28.6 수준.",
-      "MACD 히스토그램 개선세 지속, 443.2406 기록.",
-      "5일 저가($57,809.56)가 20일 저가($55,149.57) 대비 높아 Higher Low 패턴 형성."
+      "RSI 과매도 구간 진입, MACD 히스토그램 개선 신호",
+      "5일 저가가 20일 저가보다 낮은 Lower Low 패턴 확인",
+      "현재가($59,802.05)는 스윙 지지선($59,108.92) 근접, 매수 진입 전 신중한 접근 필요"
     ],
     "keyPointsEn": [
-      "RSI attempts recovery after entering oversold, at 28.6.",
-      "MACD histogram continues to improve, recording 443.2406.",
-      "5-day low ($57,809.56) is higher than 20-day low ($55,149.57), forming a Higher Low pattern."
+      "RSI entering oversold territory, MACD histogram shows improvement signal",
+      "Confirmation of Lower Low pattern with 5-day low below 20-day low",
+      "Current price ($59,802.05) near swing support ($59,108.92), requiring cautious approach before buying"
     ],
-    "riskNote": "주봉상 약세 구간 지속 및 52주 저점($55,149.57) 부근에서의 추가 하락 가능성 상존.",
-    "riskNoteEn": "Continued bearish trend on the weekly chart and the possibility of further decline near the 52-week low ($55,149.57) persist.",
-    "continuity": "직전 3거래일 연속 관망 판독 유지. 금일 RSI 과매도 구간 진입 및 MACD 히스토그램 개선으로 매수 점수 4점 부여, 관망 유지.",
-    "continuityEn": "The wait-and-see read has been maintained for the past 3 consecutive trading sessions. Today, with RSI entering oversold territory and MACD histogram improvement, a buy score of 4 is assigned, maintaining a wait-and-see stance.",
+    "riskNote": "현재가($59,802.05)가 스윙 지지선($59,108.92)을 하회할 경우 추가 하락 가능성.",
+    "riskNoteEn": "Potential for further decline if the current price ($59,802.05) falls below the swing support ($59,108.92).",
+    "continuity": "직전 3거래일 연속 관망 판독 지속. 금일 RSI 과매도 구간 진입 및 MACD 개선 신호가 관찰되었으나, 5일 저가가 20일 저가보다 낮은 Lower Low 패턴이 확인되어 매수 전환 근거는 미흡. 따라서 관망 기조 유지.",
+    "continuityEn": "The wait-and-see stance has been maintained for 3 consecutive trading days. While today's RSI entering oversold and MACD improvement signals were observed, the confirmation of a Lower Low pattern with the 5-day low below the 20-day low provides insufficient grounds for a buy transition. Therefore, the wait-and-see approach is sustained.",
     "confluenceChecklist": {
       "volumeConfirmed": false,
       "resistanceReclaimed": false,
@@ -113,6 +113,8 @@
       "oversoldExtremeOrigin": true,
       "score": "1/5",
       "verdict": "위장 가능성: 신중 필요"
-    }
+    },
+    "levelsAdjusted": true,
+    "levelsAdjustedReason": "손익비 1.08 < 1.5"
   }
 }
