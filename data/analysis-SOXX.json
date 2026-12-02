@@ -3,38 +3,38 @@
   "name": "반도체 ETF (iShares)",
   "assetType": "etf",
   "market": "us",
-  "updatedAt": "2026-12-02T20:22:30.226Z",
-  "analysisAt": "2026-12-02T20:22:30.226Z",
+  "updatedAt": "2026-12-02T23:24:37.826Z",
+  "analysisAt": "2026-12-02T23:24:37.826Z",
   "analysisPreserved": false,
   "price": {
-    "current": 142.66,
-    "change": -2.2,
-    "changePct": -1.52,
+    "current": 141.16,
+    "change": -3.7,
+    "changePct": -2.55,
     "high52": 218.65,
     "low52": 94.81,
-    "pos52": 38.6,
-    "marketState": "REGULAR",
-    "quoteTime": 1796242943,
+    "pos52": 37.4,
+    "marketState": "POST",
+    "quoteTime": 1796245200,
     "extPrice": null,
     "extChange": null,
     "extChangePct": null
   },
   "indicators": {
-    "sma20": 140.6903,
-    "sma50": 162.6917,
-    "sma100": 168.8975,
-    "sma200": 161.5235,
-    "rsi": 47.46,
+    "sma20": 140.6153,
+    "sma50": 162.6617,
+    "sma100": 168.8825,
+    "sma200": 161.516,
+    "rsi": 46.6,
     "macd": {
-      "macd": -6.530865,
-      "signal": -8.098113,
-      "histogram": 1.567249
+      "macd": -6.650523,
+      "signal": -8.122045,
+      "histogram": 1.471522
     },
     "bb": {
-      "upper": 157.6574,
-      "middle": 140.6903,
-      "lower": 123.7232,
-      "bandwidth": 0.2412
+      "upper": 157.5602,
+      "middle": 140.6153,
+      "lower": 123.6705,
+      "bandwidth": 0.241
     },
     "adx": {
       "plusDI": 25.46,
@@ -48,11 +48,11 @@
     "swingResistance": 158.58,
     "swingSupport": 130.75,
     "pivot": {
-      "pp": 139.81,
-      "r1": 161.43,
-      "r2": 180.21,
-      "s1": 121.03,
-      "s2": 99.41
+      "pp": 139.31,
+      "r1": 160.43,
+      "r2": 179.71,
+      "s1": 120.03,
+      "s2": 98.91
     }
   },
   "analysis": {
@@ -68,53 +68,51 @@
     "buyScore": 5,
     "scoreReason": "RSI 중립 구간 횡보, MACD 개선세 둔화",
     "scoreReasonEn": "RSI neutral range consolidation, MACD improvement slowing",
-    "rsiTrajectory": "37.4 → 47.5 (과매도탈출)",
-    "rsiTrajectoryEn": "37.4 → 47.5 (exiting oversold)",
-    "macdTrajectory": "히스토 -0.8467 → 1.5672 (개선)",
-    "macdTrajectoryEn": "histogram -0.8467 → 1.5672 (improving)",
-    "pricePattern": "5일 고가/저가 패턴 횡보",
-    "pricePatternEn": "5-day high/low pattern sideways",
-    "volComment": "거래량비 0.61 (위축)",
+    "rsiTrajectory": "37.4 → 46.6 (과매도탈출)",
+    "rsiTrajectoryEn": "37.4 → 46.6 (exiting oversold)",
+    "macdTrajectory": "히스토 -0.8467 → 1.4715 (개선)",
+    "macdTrajectoryEn": "histogram -0.8467 → 1.4715 (improving)",
+    "pricePattern": "5일 저가 > 20일 저가, 5일 고가 < 20일 고가 → 횡보",
+    "pricePatternEn": "5-day low > 20-day low, 5-day high < 20-day high → sideways",
+    "volComment": "거래량비 0.71 (위축)",
     "bbPosition": "중단",
-    "reason": "RSI 47.5로 중립 구간 횡보 지속, MACD 히스토그램 개선세 둔화. 5일 평균 대비 거래량 비율 0.61로 위축. 12월 2일 시장 전체 판단 전환에도 불구하고 종목 자체는 방향성 부재.",
-    "reasonEn": "RSI at 47.5 continues in neutral range consolidation, MACD histogram improvement slowing. Volume ratio at 0.61, indicating contraction. Despite market-wide shift on Dec 2, the stock itself shows no directional bias.",
-    "entry": 142.66,
+    "reason": "RSI 46.6으로 중립 구간 횡보 지속, MACD 히스토그램 개선세 둔화. 5일 평균 대비 거래량 비율 0.71로 위축. 뚜렷한 방향성 부재로 관망 유지.",
+    "reasonEn": "RSI at 46.6 continues in neutral range consolidation, MACD histogram improvement slowing. Volume ratio at 0.71, indicating contraction. Lack of clear direction warrants a wait-and-see approach.",
+    "entry": 141.16,
     "stop": 130.75,
-    "target": 166.48,
+    "target": 158.58,
     "invalidation": 130.75,
     "weeklyConflict": "충돌 없음",
     "weeklyConflictEn": "No conflict",
-    "profitTarget1": 166.48,
-    "profitTarget2": 184.34,
+    "profitTarget1": 158.58,
+    "profitTarget2": 171.65,
     "stopLoss": 130.75,
-    "narrative": "[추세 위치]\n· 현재가($142.66) vs SMA5/20/50($137.50/$140.69/$162.69): 단기·중기 추세 하회 진단\n· SMA100/200($168.90/$161.52) 대비 위치: 중장기 추세 하회, 약세 구간\n· 52주 위치(38.6%) + 현 가격대 역사적 저점 부근\n[모멘텀 지표]\n· RSI 궤적 (37.4→47.5): 과매도 탈출 후 중립 구간 진입, 상승 모멘텀 약화\n· MACD 히스토그램 궤적 (-0.8467→1.5672): 음수에서 양수로 전환했으나 개선세 둔화, 추세 전환 신호 미확인\n· 볼린저밴드 현재가 위치 (중단 $140.69): 중단 부근 횡보, 방향성 부재\n[지지·저항 구조]\n· 스윙 지지선 ($130.75): 20일 저가 기반, 하방 경직성 확인\n· 스윙 저항선 ($158.58): 5일 고가 기반, 상방 저항 구간\n· 5일/20일 고가·저가 패턴 (횡보): 추세 전환 신호 미발생\n[거래량·결론]\n· 거래량 비율 (0.61): 움직임의 신뢰도 위축\n· 현 구간 진단 (축적구간): 방향성 확인 전까지 관망 조건 유지",
-    "narrativeEn": "[Trend Position]\n· Current price ($142.66) vs SMA5/20/50 ($137.50/$140.69/$162.69): diagnosed below short/mid-term trends\n· Position vs SMA100/200 ($168.90/$161.52): below long-term trends, weak zone\n· 52-week position (38.6%) + current price range near historical lows\n[Momentum Indicators]\n· RSI trajectory (37.4→47.5): exited oversold, entered neutral zone, upward momentum weakening\n· MACD histogram trajectory (-0.8467→1.5672): turned positive from negative but improvement slowing, trend reversal signal unconfirmed\n· Bollinger Band current price position (mid-band $140.69): consolidating near mid-band, lacking directionality\n[Support & Resistance]\n· Swing support ($130.75): based on 20-day low, confirming downside rigidity\n· Swing resistance ($158.58): based on 5-day high, upper resistance zone\n· 5-day/20-day high/low pattern (sideways): no trend reversal signal generated\n[Volume & Conclusion]\n· Volume ratio (0.61): contraction in movement reliability\n· Current phase diagnosis (Accumulation): maintain wait-and-see condition until direction is confirmed",
-    "patternNote": "5일 고가/저가 패턴 횡보 구간, 방향성 탐색 중.",
-    "patternNoteEn": "Sideways pattern in 5-day high/low range, exploring direction.",
+    "narrative": "[추세 위치]\n· 현재가($141.16) vs SMA5/20/50($137.20/$140.62/$162.66): 단기·중기 추세 하회 진단\n· SMA100/200($168.88/$161.52) 대비 위치: 중장기 추세 하회\n· 52주 위치(37.4%) + 현 가격대 역사적 저점 부근\n[모멘텀 지표]\n· RSI 궤적 (37.4→46.6): 과매도 탈출 후 중립 구간 진입, 방향성 약보합\n· MACD 히스토그램 궤적 (-0.8467→1.4715): 개선세 둔화, 추세 전환 신호 미확인\n· 볼린저밴드 현재가 위치 (중단 $140.62): 중단 부근 횡보\n[지지·저항 구조]\n· 스윙 지지선 ($130.75): 20일 저가 기반\n· 스윙 저항선 ($158.58): 5일 고가 기반\n· 5일/20일 고가·저가 패턴 (횡보): 추세 방향성 부재\n[거래량·결론]\n· 거래량 비율 (0.71배): 움직임의 신뢰도 위축\n· 현 구간 진단 (축적구간): 관망 조건 유지",
+    "narrativeEn": "[Trend Position]\n· Current price($141.16) vs SMA5/20/50($137.20/$140.62/$162.66): diagnosed below short/mid-term trends\n· Position vs SMA100/200($168.88/$161.52): below mid-to-long-term trend\n· 52-week position (37.4%) + current price range near historical lows\n[Momentum Indicators]\n· RSI trajectory (37.4→46.6): exiting oversold into neutral range, weak sideways momentum\n· MACD histogram trajectory (-0.8467→1.4715): slowing improvement, trend reversal signal unconfirmed\n· Bollinger Band current price position (mid-band $140.62): consolidating around the mid-band\n[Support & Resistance]\n· Swing support ($130.75): based on 20-day low\n· Swing resistance ($158.58): based on 5-day high\n· 5-day/20-day high/low pattern (sideways): lack of directional trend\n[Volume & Conclusion]\n· Volume ratio (0.71x): contraction in conviction of movement\n· Current phase diagnosis (accumulation phase): maintaining wait-and-see conditions",
+    "patternNote": "5일 고가/저가 패턴이 20일 고가/저가 패턴과 교차하며 횡보 구간 확인. 뚜렷한 추세 형성 미흡.",
+    "patternNoteEn": "5-day high/low pattern intersecting with 20-day high/low pattern confirms a sideways range. Insufficient formation of a clear trend.",
     "keyPoints": [
-      "RSI 47.5로 중립 구간 횡보 지속",
+      "RSI 46.6으로 중립 구간 횡보 지속",
       "MACD 히스토그램 개선세 둔화",
-      "거래량비 0.61로 위축"
+      "거래량비 0.71로 위축"
     ],
     "keyPointsEn": [
-      "RSI continues to consolidate in neutral zone at 47.5",
-      "MACD histogram improvement slowing",
-      "Volume ratio at 0.61, indicating contraction"
+      "RSI consolidates in neutral range at 46.6",
+      "MACD histogram improvement is slowing",
+      "Volume ratio at 0.71 indicates contraction"
     ],
-    "riskNote": "ADX 29.8로 추세 미형성 구간, 충격성 변동 가능성 상존.",
+    "riskNote": "ADX 29.8로 뚜렷한 추세 미형성 구간, 충격성 변동 가능성 상존.",
     "riskNoteEn": "ADX at 29.8 indicates a non-trending phase, with potential for shock-like volatility.",
-    "continuity": "직전 2거래일 연속 관망 판독 유지. 금일 RSI 37.4→47.5 상승 및 MACD 히스토그램 -0.8467→1.5672 개선으로 매수 점수 상승했으나, RSI 중립 구간 횡보 지속 및 거래량 위축으로 매수 전환은 보류.",
-    "continuityEn": "The wait-and-see read has now held for 2 consecutive sessions. Today's RSI rise from 37.4 to 47.5 and MACD histogram improvement from -0.8467 to 1.5672 increased buy score, but consolidation in RSI's neutral zone and low volume led to deferring a buy action.",
+    "continuity": "직전 2거래일 연속 관망 판독 유지. 금일 RSI 37.4→46.6 상승 및 MACD 히스토그램 -0.8467→1.4715 개선으로 매수 점수 상승했으나, RSI 중립 구간 횡보 및 거래량 위축으로 관망 유지 판정.",
+    "continuityEn": "The wait-and-see stance has been maintained for the past 2 sessions. Today's RSI rise from 37.4 to 46.6 and MACD histogram improvement from -0.8467 to 1.4715 increased the buy score, but consolidation in the RSI neutral zone and low volume led to maintaining the wait-and-see decision.",
     "confluenceChecklist": {
       "volumeConfirmed": false,
       "resistanceReclaimed": false,
-      "adxLowRisk": false,
+      "adxLowRisk": true,
       "higherTimeframeAligned": false,
       "oversoldExtremeOrigin": true,
-      "score": "1/5",
-      "verdict": "위장 가능성: 신중 필요"
-    },
-    "levelsAdjusted": true,
-    "levelsAdjustedReason": "손익비 1.34 < 1.5"
+      "score": "2/5",
+      "verdict": "초기 단계: 확인 관문 남음"
+    }
   }
 }
