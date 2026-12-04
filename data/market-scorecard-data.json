@@ -1,6 +1,41 @@
 {
   "entries": [
     {
+      "id": "2026-12-04-18:20",
+      "timestamp_kst": "2026-12-04(금) 18:20 KST",
+      "key_event": {
+        "name": "고용보고서 발표 대기",
+        "name_en": "Awaiting Employment Report",
+        "time": "12월 4일(목) 08:30 ET",
+        "why": "11월 고용 지표 결과에 따라 연준 추가 금리 경로 결정 (12월 4일(금) 08:30 ET)",
+        "why_en": "November employment data will determine the Fed's additional rate path (Dec 4 (Fri) 08:30 ET)"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "미10년 국채금리 5.08% 유지와 AI 수익성 우려 속 16일 연속 부정 우위 유지",
+      "summary_en": "Negative dominance sustained for 16 consecutive days amid 5.08% 10-year yield and AI revenue concerns",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 50,
+          "name": "AI 수익성 우려",
+          "name_en": "AI Revenue Concerns",
+          "desc": "OpenAI 실적 목표 미달 보도 및 기술주 전반 하락 압력",
+          "desc_en": "OpenAI missing revenue targets report and downward pressure on tech stocks",
+          "category": "ai_tech_valuation"
+        },
+        {
+          "score": 50,
+          "name": "미10년 국채금리 고점 유지",
+          "name_en": "Persistent High 10-Year Yield",
+          "desc": "미10년 국채금리 5.08%(+0.00%) 유지, 성장주 할인율 부담 지속",
+          "desc_en": "10-year Treasury yield holds at 5.08%, maintaining discount rate pressure on growth stocks",
+          "category": "rates_treasury"
+        }
+      ],
+      "mixed_factors": []
+    },
+    {
       "id": "2026-12-04-11:50",
       "timestamp_kst": "2026-12-04(금) 11:50 KST",
       "key_event": {
@@ -462,75 +497,8 @@
         "watch": "- 미 10년 국채금리 추이: 5.08%(+0.44%)선을 넘어 추가 상승 압력이 가해지는지 여부.\n- 증시 선물 및 변동성: 뉴욕증시 개장을 앞두고 국채금리 변동에 따른 지수 선물 방향성."
       },
       "report_at": "2026-12-03(목) 08:20 KST"
-    },
-    {
-      "id": "2026-12-02-23:20",
-      "timestamp_kst": "2026-12-02(수) 23:20 KST",
-      "key_event": {
-        "name": "미 10년 국채금리 5.07%(+0.24%) 기록",
-        "name_en": "US 10-Year Treasury Yield at 5.07%",
-        "time": "12월 2일 프리마켓",
-        "why": "성장주 할인율 부담,금리 인상 압력,인플레이션 우려",
-        "why_en": "growth stock discount rate pressure, rate hike pressure, inflation concerns"
-      },
-      "positive_total": 40,
-      "negative_total": 60,
-      "summary": "미 10년 국채금리 5.07% 기록과 인플레이션 우려 지속으로 6일 연속 부정 우위 유지",
-      "summary_en": "Negative dominance maintained for 6 consecutive days amid US 10-year Treasury yield at 5.07% and persistent inflation concerns",
-      "positive_factors": [
-        {
-          "score": 25,
-          "name": "알파벳 실적 기대 지속",
-          "name_en": "Alphabet Earnings Expectations",
-          "desc": "알파벳 AI 경쟁력 부각, 클라우드 부문 성장세에 따른 투자 심리 지지",
-          "desc_en": "Alphabet AI competitiveness highlighted, investment sentiment supported by cloud growth",
-          "category": "earnings_bellwether"
-        },
-        {
-          "score": 15,
-          "name": "고용 시장 완화 신호",
-          "name_en": "Labor Market Moderation Signals",
-          "desc": "11월 ADP 민간고용 76,000건 증가: 예상치 밑도는 고용 증가로 과열 진정",
-          "desc_en": "November ADP private employment up 76K: employment growth below expectations easing overheating",
-          "category": "macro_data"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 60,
-          "name": "엔비디아 청문회 지정학 리스크",
-          "name_en": "Nvidia Hearing Geopolitical Risk",
-          "desc": "황젠순 CEO 의회 청문회 출석: AI 칩 대중국 우회 수출 논란으로 규제 강화 우려",
-          "desc_en": "CEO Jensen Huang testifies in congressional hearing: concerns over tightened regulations due to AI chip export controversies to China",
-          "category": "geopolitics"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "지수는 상승: 재료 판정과 반대",
-          "name_en": "Indexes rose, against the read of the drivers",
-          "desc": "QQQ 정규장 +1.80%·시간외 -0.54%, SPY 정규장 +0.84%. 재료는 부정 쪽이 많지만 지수는 반대로 움직였고, 뚜렷한 원인은 확인되지 않음",
-          "desc_en": "QQQ regular session +1.80%, after hours -0.54%; SPY regular session +0.84%. The drivers lean bearish, but the indexes moved the other way and no clear cause was identified",
-          "category": "other"
-        },
-        {
-          "name": "미 국채금리 수준",
-          "name_en": "US Treasury Yields",
-          "desc": "금리는 성장주 할인율을 좌우하는 핵심 변수. 12월1일(화, 뉴욕) 미10년 5.07%(+0.24%) · 미30년 5.42%(+0.02%). 움직임이 작아 방향 판단은 유보",
-          "desc_en": "Yields drive growth-stock discount rates. Today 미10년 5.07%(+0.24%) · 미30년 5.42%(+0.02%). Move too small to call: on hold",
-          "category": "rates_treasury"
-        }
-      ],
-      "report": {
-        "overview": "- 현재 판정: 긍정 40 대 부정 60으로 6일 연속 부정 우위 유지.\n- 판정 원인: 미 10년 국채금리 5.07%(+0.24%) 기록 및 지속되는 인플레이션 우려가 시장 심리 위축.\n- 하단 지지 요인: 알파벳의 AI 경쟁력과 클라우드 부문 성장, 고용 시장 완화 신호 등이 일부 긍정적 요인으로 작용.",
-        "positive": "- 알파벳 실적 기대: AI 경쟁력 부각 및 클라우드 부문 성장세를 바탕으로 투자 심리 지지.\n- 고용 시장 완화 신호: 11월 ADP 민간고용 76,000건 증가로 예상치 하회, 과열 진정 신호.",
-        "negative": "- 엔비디아 청문회 지정학 리스크: 황젠순 CEO의 의회 청문회 출석으로 AI 칩 대중국 우회 수출 논란. 규제 강화 우려 고조.\n- 미 10년 국채금리 상승: 5.07%(+0.24%) 기록하며 성장주 할인율 부담 가중 및 금리 인상 압력 상존. 인플레이션 우려 지속.",
-        "mixed": "- 미 국채금리 수준: 10년물 5.07%(+0.24%), 30년물 5.42%(+0.02%) 기록. 성장주 할인율 좌우하는 핵심 변수이나, 움직임이 작아 방향성 판단 유보.",
-        "watch": "- 고용보고서 발표(12월 4일 08: 30 ET): 11월 고용 시장 동향 확인으로 시장 방향성 결정에 영향.\n- 미 10년 국채금리 추이: 5.07%(+0.24%) 수준 유지 여부 및 추가 상승 시 성장주 부담 가중 가능성.\n- 엔비디아 관련 추가 규제 논의: 지정학 리스크 부각된 엔비디아 관련 추가 뉴스가 시장 심리에 영향."
-      },
-      "report_at": "2026-12-02(수) 23:20 KST"
     }
   ],
-  "updated_at": "2026-12-04T02:51:38Z",
+  "updated_at": "2026-12-04T09:21:06Z",
   "max_entries": 10
 }
