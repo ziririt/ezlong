@@ -1,6 +1,66 @@
 {
   "entries": [
     {
+      "id": "2026-12-05-07:00",
+      "timestamp_kst": "2026-12-05(토) 07:00 KST",
+      "key_event": {
+        "name": "11월 고용보고서 발표",
+        "name_en": "November Nonfarm Payrolls Release",
+        "time": "12월 4일(금) 08:30 ET 발표 완료",
+        "why": "예상 밖 고용 감소,연준 금리 경로 변동",
+        "why_en": "unexpected job contraction, shifting Fed rate path expectations"
+      },
+      "positive_total": 20,
+      "negative_total": 80,
+      "summary": "약한 고용 지표와 AI 기술주 차익실현 속 18일 연속 부정 우위 유지",
+      "summary_en": "Persistent negative dominance for 18 consecutive days amid weak jobs data and AI tech profit-taking",
+      "positive_factors": [
+        {
+          "score": 20,
+          "name": "미10년 국채금리 하락",
+          "name_en": "Declining 10-Year Treasury Yield",
+          "desc": "미10년 국채금리 5.02%(-1.06%) 하락: 통화정책 완화 기대감 지지",
+          "desc_en": "10-year yield drops to 5.02% (-1.06%): supporting monetary easing expectations",
+          "category": "rates_treasury"
+        }
+      ],
+      "negative_factors": [
+        {
+          "score": 45,
+          "name": "예상 밑돈 고용보고서",
+          "name_en": "Weak November Employment Report",
+          "desc": "11월 실업률 4.0% 기록: 고용시장 둔화 신호와 경기 위축 우려",
+          "desc_en": "November unemployment at 4.0%: signaling labor market deceleration and economic slowdown concerns",
+          "category": "macro_data"
+        },
+        {
+          "score": 35,
+          "name": "AI 밸류에이션 부담 가중",
+          "name_en": "Escalating AI Valuation Pressures",
+          "desc": "NVDA 정규장 -7.81% 하락 등 반도체 중심 AI 관련주 매도세 확산",
+          "desc_en": "NVDA drops 7.81% in regular session as semiconductor-led AI selloff broadens",
+          "category": "ai_tech_valuation"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "고용 둔화와 금리 경로 혼조",
+          "name_en": "Mixed Signals on Job Slowdown and Rate Path",
+          "desc": "고용 부진에 따른 연준 금리 인하 기대와 경기 침체 우려가 교차",
+          "desc_en": "Crosscurrents between Fed rate cut expectations from weak employment and economic recession fears",
+          "category": "macro_data"
+        }
+      ],
+      "report": {
+        "overview": "- 총점 및 판정 유지: 긍정 20점 대 부정 80점의 점수로 18일 연속 부정 우위 시황이 지속되는 국면.\n- 지수 및 투자심리 악화: 11월 고용보고서의 예상 밑돌은 부진과 AI 기술주 차익실현 매도세 확산이 겹치며 뉴욕증시 하방 압력 가중.\n- 지지 요인: 미 10년 국채금리 하락세가 통화정책 완화 기대를 지지하며 낙폭을 방어하는 흐름.",
+        "positive": "- 미10년 국채금리 하락: 미10년 국채금리가 5.02%(-1.06%)로 12월3일(목, 뉴욕) 대비 1.06% 하락하며 통화정책 완화 기대감을 지지하고 증시 하단을 방어.",
+        "negative": "- 예상 밑돈 고용보고서: 11월 실업률이 4.0%를 기록하며 고용시장 둔화 신호와 경기 위축 우려를 자극하고 투자 심리를 냉각.\n- AI 밸류에이션 부담 가중: 엔비디아(NVDA) 정규장이 7.81% 급락하는 등 반도체 중심의 AI 관련주로 매도세가 확산되며 지수 하락 주도.",
+        "mixed": "- 고용 둔화와 금리 경로 혼조: 고용 지표 부진에 따른 연준의 금리 인하 기대감이 통화정책 완화 요인으로 작용하는 동시에, 실업률 상승과 고용 둔화가 경기 침체 우려를 동시에 키우며 시장 방향성이 교차.",
+        "watch": "- 미10년 국채금리 실시간 추이: 5.02%에서 추가 하락하여 통화정책 완화 기대를 지지하는지 확인.\n- 지수 선물 움직임: 뉴욕증시 마감 후 시간외 거래에서 반도체 및 AI 기술주의 추가 매도세 진정 여부 확인."
+      },
+      "report_at": "2026-12-05(토) 07:00 KST"
+    },
+    {
       "id": "2026-12-04-23:20",
       "timestamp_kst": "2026-12-04(금) 23:20 KST",
       "key_event": {
@@ -193,7 +253,15 @@
         "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
         "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
         "floor": 0
-      }
+      },
+      "report": {
+        "overview": "- 총점 및 기조: 긍정 0 대 부정 100의 스코어로 15일 연속 부정 우위의 장세 지속.\n- 장세 요인: 미 10년 국채금리 5.08%의 높은 수준 유지에 따른 성장주 할인율 압박과 기술주 혼조세 복합 작용.\n- 하단 지지력: 반도체 섹터 내 특정 종목 실적 기대감과 고용보고서 대기 관망세가 얽힌 국면.",
+        "positive": "- 호재 없음: 현재 시장 전반을 누르는 매크로 압박과 관망세로 인해 긍정 요인 집계되지 않음.",
+        "negative": "- 미 10년 국채금리 5.08% 유지: 미국 10년 국채금리가 5.08%(-0.00%) 수준을 유지하면서 높은 금리 부담이 성장주 밸류에이션 할인율을 강하게 압박.",
+        "mixed": "- 고용보고서 발표 대기 속 관망세: 11월 고용보고서 발표를 앞두고 연준의 추가 금리 경로를 가늠하려는 투심이 맞물려 방향성 탐색 국면 연출.\n- 브로드컴 실적 기대감 유입: AVGO의 AI 성장성 재평가가 부각되면서 반도체 섹터 하단을 지지하는 혼조 양상 유도.",
+        "watch": "- 미 10년 국채금리 추이 확인: 5.08% 선에서의 변동성 여부와 채권 시장의 수급 변화 추적.\n- 기술주 지수 선물 움직임: 나스닥 등 주요 기술주의 단기 등락과 반도체 섹터의 지지력 유지 여부 실시간 확인."
+      },
+      "report_at": "2026-12-05(토) 07:00 KST"
     },
     {
       "id": "2026-12-04-08:20",
@@ -474,58 +542,8 @@
         "watch": "- 고용보고서(11월분) 발표(12월 4일(목) 08: 30 ET, 약 28시간 뒤): 발표 직전 변동성 확대 국면에서 채권 금리와 지수 선물의 방향성 결정.\n- 실시간 국채금리 및 환율 추이: 미 10년 국채금리가 5.08%(+0.44%) 선을 지속 상회할 경우 추가적인 성장주 차익실현 압력 심화 여부 확인."
       },
       "report_at": "2026-12-03(목) 18:20 KST"
-    },
-    {
-      "id": "2026-12-03-11:50",
-      "timestamp_kst": "2026-12-03(목) 11:50 KST",
-      "key_event": {
-        "name": "미 10년 국채금리 5.08%(+0.44%) 기록",
-        "name_en": "US 10-Year Treasury Yield Hits 5.08%",
-        "time": "12월 2일(화, 뉴욕) 마감 기준",
-        "why": "성장주 할인율 압박,금리 수준 부담,인플레이션 경계",
-        "why_en": "Growth stock discount pressure, high interest burden, inflation vigilance"
-      },
-      "positive_total": 0,
-      "negative_total": 100,
-      "summary": "미 10년 국채금리 5.08% 기록과 인플레이션 우려 지속으로 9일 연속 부정 우위 유지",
-      "summary_en": "Negative dominance sustained for 9 consecutive sessions due to 5.08% US 10-year yield and persistent inflation concerns",
-      "positive_factors": [],
-      "negative_factors": [
-        {
-          "score": 100,
-          "name": "대형 기술주 차익실현 매물 출회",
-          "name_en": "Profit-Taking Hits Large-Cap Tech Stocks",
-          "desc": "NVDA -3.16%, GOOGL -2.78% 하락: 밸류에이션 부담에 따른 차익실현 매물",
-          "desc_en": "NVDA falls 3.16%, GOOGL drops 2.78%: profit-taking driven by valuation pressures",
-          "category": "ai_tech_valuation"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "미 국채금리 수준",
-          "name_en": "US Treasury Yields",
-          "desc": "금리는 성장주 할인율을 좌우하는 핵심 변수. 12월2일(수, 뉴욕) 미10년 5.08%(+0.44%) · 미30년 5.43%(+0.18%). 움직임이 작아 방향 판단은 유보",
-          "desc_en": "Yields drive growth-stock discount rates. Today 미10년 5.08%(+0.44%) · 미30년 5.43%(+0.18%). Move too small to call: on hold",
-          "category": "rates_treasury"
-        }
-      ],
-      "one_sided": {
-        "empty": "positive",
-        "why": "direction",
-        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
-        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
-        "floor": 0
-      },
-      "report": {
-        "overview": "- 총점 및 기조: 긍정 0점 대 부정 100점을 기록하며 9일 연속 부정 우위의 장세 지속. 미 10년 국채금리 5.08%(+0.44%) 경신에 따른 밸류에이션 부담이 시장 전반을 강하게 압박하는 국면.\n- 하락 압력의 원인: 미 10년 국채금리가 5.08%(+0.44%)까지 치솟고 30년물 또한 5.43%를 기록하면서, 고금리 장기화 우려와 성장주 미래 현금흐름에 대한 할인율 압박이 동시에 작용.\n- 시장 반응: 대형 기술주를 중심으로 차익실현 매물이 집중적으로 출회되며 지수 하락을 주도. 반도체 및 주요 빅테크 종목들이 일제히 약세를 보이며 혼조 양상 속 하방 압력 심화.",
-        "positive": "- 호재 요인 부재: 현재 국채금리 급등과 인플레이션 경계감이 시장을 완전히 지배하고 있어, 증시 상방을 지지할 만한 뚜렷한 호재성 재료는 관측되지 않음.",
-        "negative": "- 미 10년 국채금리 5.08%(+0.44%) 기록: 12월 2일 뉴욕 채권시장에서 미 10년 국채금리가 12월1일(화, 뉴욕) 대비 5.08%(+0.44%) 급등한 5.08%, 30년물은 0.18% 상승한 5.43%를 기록. 연준의 추가 금리 인상 가능성과 인플레이션 고착화 우려가 채권 매도세를 자극하며 주식시장 전반의 밸류에이션 매력을 크게 저하시키는 요인으로 작용.\n- 대형 기술주 차익실현 매물 출회: 국채금리 급등에 따른 할인율 부담을 직면하면서 주요 빅테크 및 반도체 종목에서 매물이 대거 출회. 엔비디아가 3.16%, 알파벳이 2.78% 하락하는 등 지수 시가총액 상위 종목들의 낙폭이 커지며 투자 심리를 급격히 위축.",
-        "mixed": "- 미 국채금리 수준의 방향성: 금리는 성장주 할인율을 결정하는 가장 핵심적인 변수이나, 이날 10년물 5.08%(+0.44%)와 30년물 5.43% 기록 이후 추가적인 변동 폭이 제한되면서 일방적인 하락 혹은 반등으로의 방향성 판단은 일단 유보된 상태.",
-        "watch": "- 실측 지표 추이 확인: 향후 12시간 동안 미 10년 국채금리 추가 상승 여부와 주요 외환·상품 시장의 실시간 변동성을 주시하며 추가 하방 압력 가중 여부 점검.\n- 고용보고서(11월분) 발표 대기: 12월 4일(금) 08:30 ET 예정인 고용 지표 발표를 앞두고 연준의 금리 경로를 가늠하려는 경계 매물 출회 가능성 주시."
-      },
-      "report_at": "2026-12-03(목) 11:50 KST"
     }
   ],
-  "updated_at": "2026-12-04T14:21:21Z",
+  "updated_at": "2026-12-04T22:01:53Z",
   "max_entries": 10
 }
