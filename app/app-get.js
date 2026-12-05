@@ -1,7 +1,7 @@
 /* EZLONG 웹앱 공용 「앱으로 설치」 안내 (2026-12-05)
  * 쓰는 법: 페이지 맨 끝에 <script src="https://ezlong.com/app/app-get.js" data-app="pdf" defer></script>
  *   data-app: pdf | convert | time | skyblue | battery | longlong
- *   data-before: (선택) 이 CSS 선택자 앞에 넣는다. 기본은 footer 앞, 없으면 body 끝.
+ *   data-before: (선택) 이 CSS 선택자 앞에 넣는다. 기본은 아래 광고(.ad-bottom) 앞, 없으면 footer 앞, 없으면 body 끝.
  * - 페이지의 <html lang> 을 따라 말을 바꾼다(언어를 바꾸면 따라 바뀐다).
  * - 앱 안(웹뷰)이나 홈 화면에 설치된 웹앱으로 열렸으면 보이지 않는다.
  * - 아이폰·아이패드·맥은 App Store, 안드로이드는 Google Play(정식 공개된 앱만), 그 밖은 둘 다.
@@ -54,7 +54,7 @@
     return T[l.split('-')[0]] || T.en;
   }
 
-  var css = '.ezget{max-width:560px;margin:28px auto 8px;padding:22px 20px;border-radius:22px;background:var(--card,#fff);box-shadow:0 6px 24px rgba(0,0,0,.08);text-align:center;font-family:inherit;box-sizing:border-box;width:calc(100% - 32px)}'
+  var css = '.ezget{max-width:560px;margin:16px auto 8px;padding:22px 20px;border-radius:22px;background:var(--card,#fff);box-shadow:0 6px 24px rgba(0,0,0,.08);text-align:center;font-family:inherit;box-sizing:border-box;width:calc(100% - 32px)}'
     + '.ezget h3{margin:0 0 6px;font-size:21px;font-weight:800;color:var(--ink,#111);letter-spacing:-.01em}'
     + '.ezget p{margin:0 0 16px;font-size:15px;color:var(--ink2,#666)}'
     + '.ezget .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}'
@@ -79,7 +79,7 @@
   render();
   function place() {
     var sel = S && S.getAttribute('data-before');
-    var ref = (sel && document.querySelector(sel)) || document.querySelector('footer');
+    var ref = (sel && document.querySelector(sel)) || document.querySelector('.ad-bottom') || document.querySelector('footer');
     if (ref && ref.parentNode) ref.parentNode.insertBefore(box, ref); else document.body.appendChild(box);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', place); else place();
