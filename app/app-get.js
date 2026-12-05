@@ -17,7 +17,7 @@
     ezscan:   { ios: '6831524445', play: 'com.ezlong.ezscan' },
     photo:    { ios: '6826869242', play: 'com.ezlong.phototime' },
     battery:  { ios: '6826663841', play: 'com.ezlong.batterylife' },
-    longlong: { ios: '6825152239', play: '' }
+    longlong: { ios: '6825152239', play: 'com.longlong.app' }
   };
   var A = APPS[key];
   if (!A) return;
