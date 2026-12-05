@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "2026-12-05-11:50",
+      "timestamp_kst": "2026-12-05(토) 11:50 KST",
+      "key_event": {
+        "name": "11월 고용보고서 발표",
+        "name_en": "November Jobs Report Release",
+        "time": "12월 4일(금) 08:30 ET 발표 완료",
+        "why": "고용 둔화와 Fed 금리 경로 변동",
+        "why_en": "Labor market slowdown and Fed rate path shifts"
+      },
+      "positive_total": 15,
+      "negative_total": 85,
+      "summary": "11월 고용 둔화와 엔비디아 관련 악재 및 AI 밸류에이션 부담 속 20일 연속 부정 우위 지속",
+      "summary_en": "Prolonged 20-day negative dominance amid November job slowdown, Nvidia woes, and AI valuation pressures",
+      "positive_factors": [
+        {
+          "score": 15,
+          "name": "금리 하락 반영",
+          "name_en": "Treasury Yields Decline",
+          "desc": "미10년 국채금리 5.02%(-1.06%) 하락: 단기 자금 부담 완화",
+          "desc_en": "US 10-year yield fell to 5.02% (-1.06%): easing short-term funding pressures",
+          "category": "rates_treasury"
+        }
+      ],
+      "negative_factors": [
+        {
+          "score": 35,
+          "name": "실업률과 고용 지표 둔화",
+          "name_en": "Softening Employment Data",
+          "desc": "실업률 4.0%와 고용 감소: 경기 둔화 우려와 시장 침체 압력",
+          "desc_en": "Unemployment at 4.0% and job contraction: growth concerns and recession pressures",
+          "category": "macro_data"
+        },
+        {
+          "score": 30,
+          "name": "엔비디아 내부 조사 및 공시 지연",
+          "name_en": "Nvidia Probe and Filing Delay",
+          "desc": "엔비디아 CEO 관련 의혹 및 10-Q 지연: 반도체 밸류에이션 충격",
+          "desc_en": "Nvidia CEO scrutiny and 10-Q filing delay: shocking semiconductor valuations",
+          "category": "company_specific"
+        },
+        {
+          "score": 20,
+          "name": "AI 밸류에이션 부담 확대",
+          "name_en": "AI Valuation Concerns",
+          "desc": "기술주 전반 하락과 VIX 21.67(+17.39%) 급등: 위험회피 심리 강화",
+          "desc_en": "Broad tech sell-off and VIX surge to 21.67 (+17.39%): heightened risk aversion",
+          "category": "ai_tech_valuation"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "고용 둔화와 금리 경로 혼조",
+          "name_en": "Mixed Jobs and Rate Path",
+          "desc": "고용 위축에 따른 경기 침체 우려와 완화 기대가 엇갈리는 국면",
+          "desc_en": "Conflicting views between recession fears from job contraction and rate cut hopes",
+          "category": "macro_data"
+        }
+      ],
+      "report": {
+        "overview": "- 총점 판정 및 우위 지속: 긍정 15점 대 부정 85점의 점수 비율을 기록하며 20거래일 연속으로 부정적 심리가 시장을 지배하는 국면 형성.\n- 시장 하락의 복합 원인: 11월 고용보고서에서 나타난 실업률 상승과 고용 둔화, 그리고 엔비디아의 내부 공시 지연 악재가 겹치며 기술주 전반의 밸류에이션 부담 가중.\n- 변동성 확대와 위험회피: 시장의 공포 심리를 반영하는 VIX 지수가 21.67로 17.39% 급등하며 투자자들의 적극적인 위험 자산 회피 현상 주도.\n- 하단 지지 요인: 미 10년 국채금리가 5.02%(-1.06%)로 1.06% 하락하며 단기 자금 조달 비용 및 금리 부담을 일부 완화시키는 작용 수행.",
+        "positive": "- 금리 하락 반영: 미 10년 국채금리가 5.02%(-1.06%)로 12월3일(목, 뉴욕) 대비 1.06% 하락하면서 채권 시장의 금리 급등세가 진정되고 주식 시장의 단기 자금 부담이 일부 완화.",
+        "negative": "- 실업률과 고용 지표 둔화: 실업률이 4.0%를 기록하고 고용이 감소세를 보이면서 미 연방준비제도의 긴축 장기화와 경기 침체 공포가 동시에 확산되며 시장에 하방 압력 가중.\n- 엔비디아 내부 조사 및 공시 지연: 엔비디아와 관련된 내부 통제 부실 문제 및 CEO 관련 의혹 제기로 인해 분기 보고서인 10-Q 제출이 지연되면서 반도체 섹터 전반의 밸류에이션 충격 유발.\n- AI 밸류에이션 부담 확대: 기술주 고평가 논란 속에서 엔비디아 관련 악재가 겹쳐지며 변동성 지수 VIX가 21.67로 17.39% 급등하고 투자자들의 위험회피 심리가 극대화.",
+        "mixed": "- 고용 둔화와 금리 경로 혼조: 11월 고용 둔화와 실업률 4.0% 기록이 경기 침체 우려를 키워 주식 시장에 악재로 작용하는 동시에, 고용 위축이 미 연방준비제도의 금리 인하 기대감을 자극하여 금리 하락을 유도하는 양면적 성격 보유.",
+        "watch": "- 시장 실측 지표 추이 확인: 현재 시점에서 12시간 이내에 예정된 공식 경제 지표 발표나 연준 일정이 부재하므로, 미 10년 국채금리의 하락세 지속 여부와 VIX 지수의 변동성 추이를 실시간으로 확인.\n- 지수 선물 방향성 점검: S&P 500 및 나스닥 지수의 야간 선물 움직임을 통해 전날 발생한 엔비디아 관련 악재와 고용 둔화 여진이 추가 매도세를 유발하는지 관찰."
+      },
+      "report_at": "2026-12-05(토) 11:50 KST"
+    },
+    {
       "id": "2026-12-05-08:20",
       "timestamp_kst": "2026-12-05(토) 08:20 KST",
       "key_event": {
@@ -508,59 +576,8 @@
         "watch": "- 고용보고서 발표 대기: 12월 4일(금) 08:30 ET로 예정된 11월 고용보고서 발표를 앞두고 약 23시간 동안의 지수 선물 및 채권 시장의 변동성 추이 확인.\n- 실측 시장 지표: 미 10년 국채금리의 5.04%(-0.63%) 부근 등락과 암호화폐 시장 급락에 따른 위험 자산 투자 심리 변화 점검."
       },
       "report_at": "2026-12-03(목) 23:20 KST"
-    },
-    {
-      "id": "2026-12-03-21:50",
-      "timestamp_kst": "2026-12-03(목) 21:50 KST",
-      "key_event": {
-        "name": "미 10년 국채금리 상승",
-        "name_en": "Rise in 10-Year Treasury Yield",
-        "time": "12월 3일 프리마켓",
-        "why": "미 10년 국채금리 5.08%(+0.44%): 성장주 할인율 압박 가중",
-        "why_en": "10-year Treasury yield at 5.08% (+0.44%): Increased pressure on growth stock discount rates"
-      },
-      "positive_total": 0,
-      "negative_total": 100,
-      "summary": "미 10년 국채금리 5.08% 기록과 인플레이션 우려 지속으로 11일 연속 부정 우위 유지",
-      "summary_en": "11 consecutive days of negative dominance maintained due to 10-year Treasury yield at 5.08% and persistent inflation concerns",
-      "positive_factors": [],
-      "negative_factors": [
-        {
-          "score": 50,
-          "name": "미 10년 국채금리 상승",
-          "name_en": "Rise in 10-Year Treasury Yield",
-          "desc": "미 10년 국채금리 5.08%(+0.44%): 성장주 할인율 압박 가중",
-          "desc_en": "10-year Treasury yield at 5.08% (+0.44%): Increased pressure on growth stock discount rates",
-          "category": "rates_treasury"
-        },
-        {
-          "score": 50,
-          "name": "빅테크 암호화 보안 우려",
-          "name_en": "Big Tech Cryptosecurity Concerns",
-          "desc": "AI 확산 속 암호 보안 취약점 부각: 규제 및 비용 부담 확대",
-          "desc_en": "Cryptosecurity vulnerabilities highlighted amid AI expansion: Regulatory and cost burdens expanded",
-          "category": "ai_tech_valuation"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "고용보고서 발표 대기",
-          "name_en": "Waiting for Jobs Report",
-          "desc": "12월 4일(목) 08:30 ET 고용보고서 발표를 앞두고 관망세 유지",
-          "desc_en": "Maintaining a wait-and-see stance ahead of the jobs report release on Dec 4 at 08:30 ET",
-          "category": "macro_data"
-        }
-      ],
-      "report": {
-        "overview": "- 총점 긍정 0 대 부정 100 판정의 배경: 미 10년 국채금리 5.08%(+0.44%) 기록과 인플레이션 우려 지속으로 11일 연속 부정 우위 유지.\n- 핵심 하방 압력: 미 10년 국채금리 5.08%(+0.44%) 기록에 따른 성장주 할인율 압박 가중과 빅테크 암호화 보안 우려 부각.\n- 시장 전반의 분위기: 고용보고서 발표 대기를 앞둔 관망세와 함께 기술주 중심의 변동성 확대 지속.",
-        "positive": "- 현재 반영된 호재성 재료 부재로 해당 항목 없음.",
-        "negative": "- 미 10년 국채금리 상승: 미 10년 국채금리 5.08%(+0.44%) 기록으로 인해 미래 현금흐름 할인율이 높아지며 기술주 및 성장주 전반의 밸류에이션 압박 가중.\n- 빅테크 암호화 보안 우려: 인공지능(AI) 확산 속 암호 보안 취약점이 부각되면서 관련 규제 및 비용 부담 확대 우려로 투자 심리 위축.",
-        "mixed": "- 고용보고서 발표 대기: 12월 4일(목) 08:30 ET 고용보고서 발표를 앞두고 연준의 금리 경로에 대한 해석이 엇갈리며 시장 참여자들의 관망세 유지.",
-        "watch": "- 실측 매크로 지표 확인: 다우, S&P 500, 나스닥 선물 시장에서 인플레이션 우려 및 금리 상승에 대한 단기 포지셔닝 변화 방향 점검."
-      },
-      "report_at": "2026-12-03(목) 21:50 KST"
     }
   ],
-  "updated_at": "2026-12-04T23:21:06Z",
+  "updated_at": "2026-12-05T02:51:17Z",
   "max_entries": 10
 }
