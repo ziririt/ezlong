@@ -1,6 +1,6 @@
 /* EZLONG 웹앱 공용 「앱으로 설치」 안내 (2026-12-05)
  * 쓰는 법: 페이지 맨 끝에 <script src="https://ezlong.com/app/app-get.js" data-app="pdf" defer></script>
- *   data-app: pdf | convert | time | skyblue | battery | longlong
+ *   data-app: pdf | convert | time | skyblue | ezscan | photo | battery | longlong
  *   data-before: (선택) 이 CSS 선택자 앞에 넣는다. 기본은 아래 광고(.ad-bottom) 앞, 없으면 footer 앞, 없으면 body 끝.
  * - 페이지의 <html lang> 을 따라 말을 바꾼다(언어를 바꾸면 따라 바뀐다).
  * - 앱 안(웹뷰)이나 홈 화면에 설치된 웹앱으로 열렸으면 보이지 않는다.
@@ -10,11 +10,13 @@
   var S = document.currentScript;
   var key = (S && S.getAttribute('data-app')) || '';
   var APPS = {
-    pdf:      { ios: '6831362185', play: '' },
-    convert:  { ios: '6831877840', play: '' },
+    pdf:      { ios: '6831362185', play: 'com.ezlong.webpdf' },
+    convert:  { ios: '6831877840', play: 'com.ezlong.ezconverter' },
     time:     { ios: '6793780938', play: 'com.ezlong.flipzenweather' },
-    skyblue:  { ios: '6802185169', play: 'com.ziririt.simpletext' },
-    battery:  { ios: '6826663841', play: '' },
+    skyblue:  { ios: '', play: 'com.ziririt.simpletext' },  // 아이폰 새 버전(Pro) 심사 뒤 ios 채움
+    ezscan:   { ios: '6831524445', play: 'com.ezlong.ezscan' },
+    photo:    { ios: '6826869242', play: 'com.ezlong.phototime' },
+    battery:  { ios: '6826663841', play: 'com.ezlong.batterylife' },
     longlong: { ios: '6825152239', play: '' }
   };
   var A = APPS[key];
@@ -27,7 +29,7 @@
 
   var isApple = /iPhone|iPad|iPod|Macintosh/.test(ua);
   var isAndroid = /Android/.test(ua);
-  var showIOS = !isAndroid;
+  var showIOS = !isAndroid && !!A.ios;
   var showPlay = !!A.play && !isApple;
   if (!showIOS && !showPlay) return;
 
