@@ -86,15 +86,18 @@
 <p>묻고, 언제든 설정 앱 &gt; 개인정보 보호 및 보안 &gt; 추적에서 바꿀 수 있습니다.</p>
 <p>허용하지 않으셔도 앱의 모든 기능은 그대로 동작합니다.</p>
 <hr>
-<h2>4. AI 편집 (선택 기능, 기본 꺼짐)</h2>
-<p>&#x27;AI 편집&#x27;은 회원님이 <strong>직접 발급한 API 키</strong>를 넣었을 때만 동작합니다.</p>
-<ul><li>키는 <strong>회원님 기기에만</strong> 저장됩니다. 개발자에게 전송되지 않고,</li></ul>
-<p>  iCloud로도 동기화되지 않습니다</p>
-<ul><li>이 기능을 쓰면, 그때 편집을 요청한 <strong>그 메모의 글</strong>이 회원님이 고른</li></ul>
-<p>  AI 회사(OpenAI, Anthropic, Google, xAI 등)의 서버로 전송됩니다.</p>
-<p>  그 회사가 그 글을 어떻게 다루는지는 <strong>그 회사의 방침</strong>을 따릅니다</p>
-<ul><li>키를 넣지 않으면 이 기능은 동작하지 않고, 어떤 글도 밖으로 나가지</li></ul>
-<p>  않습니다</p>
+<h2>4. AI 기능 (선택 기능, 기본 꺼짐)</h2>
+<p>AI 편집, 말로 편집, 태그 뽑기, 스타일 정리, 회의록 정리 같은 AI 기능은 회원님이 <strong>직접 발급한 API 키</strong>를 넣었을 때만 동작합니다.</p>
+<ul>
+<li>키는 <strong>회원님 기기에만</strong> 저장됩니다. 개발자에게 전송되지 않습니다.</li>
+<li><strong>보내기 전에 앱 안에서 묻습니다.</strong> AI 기능을 처음 쓸 때와 AI 회사를 바꿀 때, 무엇을 어느 회사로 보내는지 보여 드리고 동의하신 경우에만 보냅니다. 동의는 앱 설정의 AI 칸에서 언제든 거둘 수 있습니다.</li>
+<li><strong>보내는 것:</strong> 그때 AI 기능을 쓴 메모의 제목과 본문(또는 고른 부분), 회원님이 입력한 지시. 그림, 첨부 파일, 다른 메모, 계정 정보는 보내지 않습니다.</li>
+<li><strong>받는 곳:</strong> 키를 발급한 AI 회사 한 곳 — OpenAI(ChatGPT), Anthropic(Claude), Google(Gemini), xAI(Grok) 중 하나. 회원님 기기에서 그 회사 서버로 바로 보내며(전송 중 암호화), 개발자 서버를 거치지 않고 개발자는 이 내용을 저장하지 않습니다.</li>
+<li><strong>쓰임:</strong> 회원님이 요청한 편집·정리 결과를 받아 메모에 보여 주는 데에만 씁니다. 광고, 분석, 추적에 쓰지 않습니다.</li>
+<li><strong>보호 수준:</strong> 이 회사들은 각자의 API 약관과 개인정보 처리방침에 따라 전송 중 암호화와 접근 통제로 데이터를 보호하며, 이는 이 방침과 같거나 더 높은 수준입니다. OpenAI 와 Anthropic 은 API 로 받은 내용을 기본적으로 모델 학습에 쓰지 않는다고 밝히고 있습니다. Google 의 무료 Gemini 키로 보낸 내용은 Google 이 제품 개선에 쓸 수 있으니, 원치 않으시면 유료 키를 쓰십시오.</li>
+<li>각 회사 방침: <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://x.ai/legal/privacy-policy">xAI</a></li>
+<li>키를 넣지 않거나 동의하지 않으면 AI 기능은 동작하지 않고, 어떤 글도 밖으로 나가지 않습니다.</li>
+</ul>
 <hr>
 <h2>5. 개발자가 받는 통계</h2>
 <p>애플과 구글이 개발자에게 주는 <strong>익명 집계 통계</strong>(설치 수, 나라별 사용자</p>
@@ -164,14 +167,18 @@
 <p>time it opens, and you can change it at any time in Settings → Privacy &amp;</p>
 <p>Security → Tracking. Every feature of the app works the same if you decline.</p>
 <hr>
-<h2>4. AI editing (optional, off by default)</h2>
-<p>&quot;AI editing&quot; only works when you supply <strong>your own API key</strong>.</p>
-<ul><li>The key is stored <strong>only on your device</strong>. It is never sent to the</li></ul>
-<p>  developer, and it is not synced through iCloud.</p>
-<ul><li>When you use the feature, the text of <strong>that one note</strong> is sent to the AI</li></ul>
-<p>  company you chose (OpenAI, Anthropic, Google, xAI and so on). How that</p>
-<p>  company handles the text is governed by <strong>their</strong> policy.</p>
-<ul><li>Without a key the feature does nothing, and no text leaves your device.</li></ul>
+<h2>4. AI features (optional, off by default)</h2>
+<p>AI features such as AI editing, voice editing, tag suggestions, style tidy and meeting notes only work when you supply <strong>your own API key</strong>.</p>
+<ul>
+<li>The key is stored <strong>only on your device</strong>. It is never sent to the developer.</li>
+<li><strong>We ask inside the app before anything is sent.</strong> The first time you use an AI feature, and whenever you switch AI company, the app shows what will be sent and to which company, and sends only if you agree. You can withdraw consent at any time in the app's Settings, in the AI section.</li>
+<li><strong>What is sent:</strong> the title and text of the note you are using the AI feature on (or the part you selected) and the instruction you typed. Images, attachments, other notes and account information are not sent.</li>
+<li><strong>Who receives it:</strong> the one AI company that issued your key — OpenAI (ChatGPT), Anthropic (Claude), Google (Gemini) or xAI (Grok). It goes directly from your device to that company's servers (encrypted in transit). It does not pass through the developer's servers, and the developer does not store it.</li>
+<li><strong>How it is used:</strong> only to return the edit or tidy result you asked for and show it in your note. It is not used for advertising, analytics or tracking.</li>
+<li><strong>Level of protection:</strong> these companies protect the data under their API terms and privacy policies with encryption in transit and access controls, a level of protection equal to or greater than this policy. OpenAI and Anthropic state that by default they do not use content received through their API to train models. Content sent with a free Google Gemini key may be used by Google to improve its products; use a paid key if you do not want that.</li>
+<li>Each company's policy: <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://x.ai/legal/privacy-policy">xAI</a></li>
+<li>Without a key, or without your consent, the AI features do nothing and no text leaves your device.</li>
+</ul>
 <hr>
 <h2>5. Statistics the developer receives</h2>
 <p>The developer can see the <strong>anonymous, aggregated statistics</strong> that Apple and</p>
