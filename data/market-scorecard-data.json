@@ -1,6 +1,64 @@
 {
   "entries": [
     {
+      "id": "2026-12-06-18:20",
+      "timestamp_kst": "2026-12-06(일) 18:20 KST",
+      "key_event": {
+        "name": "11월 고용보고서 부진",
+        "name_en": "November US Payrolls Contract",
+        "time": "12월 4일(목, 뉴욕) 발표",
+        "why": "예상 밖 고용 감소, Fed 금리 경로 변동",
+        "why_en": "Unexpected payroll contraction, shifting Fed rate path"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "11월 고용 둔화와 AI 밸류에이션 부담 속 27일 연속 부정 우위 지속",
+      "summary_en": "Bearish bias continues for 27 straight sessions amid soft US payrolls and AI valuation pressures",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 55,
+          "name": "11월 비농업 고용 감소",
+          "name_en": "November Nonfarm Payrolls Contract",
+          "desc": "미국 11월 고용 감소 및 실업률 4.0% 기록: 경기 둔화 우려 확대",
+          "desc_en": "US November payrolls contract and unemployment falls to 4%: growth concerns intensify",
+          "category": "macro_data"
+        },
+        {
+          "score": 45,
+          "name": "반도체 밸류에이션 재평가",
+          "name_en": "Semiconductor Valuation Re-rating",
+          "desc": "SOXX 137.60(-6.59%) 급락: 메모리 및 AI 칩 밸류에이션 부담 작용",
+          "desc_en": "SOXX tumbles 6.59% to $137.60: memory and AI chip valuation pressures weigh heavily",
+          "category": "ai_tech_valuation"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "12월 FOMC 금리 결정 대기",
+          "name_en": "Upcoming December FOMC Rate Decision",
+          "desc": "12월 9일(수) 14:00 ET FOMC 금리 결정을 앞두고 관망세와 경계감 공존",
+          "desc_en": "Awaiting the Dec 9 FOMC rate decision at 14:00 ET as caution and uncertainty persist",
+          "category": "fed_policy"
+        }
+      ],
+      "one_sided": {
+        "empty": "positive",
+        "why": "direction",
+        "note": "긍정 재료 없음: 이번 회차에는 시장 전체를 움직인 긍정 재료가 확인되지 않았습니다. 시장 전체에 영향을 줄 정도가 아닌 개별 기업 뉴스와 가격 움직임 자체는 재료로 세지 않습니다.",
+        "note_en": "No positive drivers this round: nothing market-wide on the upside passed our checks. Single-company news and price moves by themselves are not counted.",
+        "floor": 0
+      },
+      "report": {
+        "overview": "- 총점 긍정 0 대 부정 100의 판정이 27일 연속으로 지속되며 시장 전반에 깊은 침체 분위기 형성\n- 11월 비농업 고용보고서 부진과 반도체 밸류에이션 부담이 동시에 겹치며 지수를 강하게 압박\n- 12월 FOMC 금리 결정을 앞둔 경계감과 연준의 통화정책 경로 변동 우려가 하단을 지지하지 못하는 모습",
+        "positive": "- 현재 시장을 지탱할 만한 긍정적 재료는 전무하여 호재 항목은 비어 있음",
+        "negative": "- 11월 비농업 고용 감소: 미국 11월 고용 감소 및 실업률 4.0% 기록에 따라 경기 둔화 우려 확대.\n- 반도체 밸류에이션 재평가: 필라델피아 반도체 지수 SOXX가 137.60선으로 6.59% 급락하며 메모리 및 AI 칩 전반의 밸류에이션 부담 작용.",
+        "mixed": "- 12월 FOMC 금리 결정 대기: 12월 9일(수) 14:00 ET FOMC 금리 결정을 앞두고 연준의 인플레이션 대응과 금리 경로 변동에 대한 관망세와 경계감 공존.",
+        "watch": "- 현재 시각 기준 향후 12시간 내에 예정된 공식 이벤트는 없으므로, 국채금리 움직임과 지수 선물의 실시간 변동 추이를 통한 시장 포지셔닝 확인"
+      },
+      "report_at": "2026-12-06(일) 18:20 KST"
+    },
+    {
       "id": "2026-12-06-11:50",
       "timestamp_kst": "2026-12-06(일) 11:50 KST",
       "key_event": {
@@ -531,68 +589,8 @@
         "watch": "- 미10년 국채금리 실시간 추이: 5.02%에서 추가 하락하여 통화정책 완화 기대를 지지하는지 확인.\n- 지수 선물 움직임: 뉴욕증시 마감 후 시간외 거래에서 반도체 및 AI 기술주의 추가 매도세 진정 여부 확인."
       },
       "report_at": "2026-12-05(토) 07:00 KST"
-    },
-    {
-      "id": "2026-12-04-23:20",
-      "timestamp_kst": "2026-12-04(금) 23:20 KST",
-      "key_event": {
-        "name": "11월 고용보고서 발표",
-        "name_en": "November Employment Report Released",
-        "time": "12월 4일(금, 뉴욕) 08:30 ET",
-        "why": "예상 밖 고용 감소,연준 금리 경로 변동",
-        "why_en": "Unexpected job losses, shifts in Fed rate path"
-      },
-      "positive_total": 15,
-      "negative_total": 85,
-      "summary": "약한 고용 지표와 OpenAI 수익성 우려 속 17일 연속 부정 우위 유지",
-      "summary_en": "Negative dominance maintained for 17 consecutive days amid weak jobs data and OpenAI revenue concerns",
-      "positive_factors": [
-        {
-          "score": 15,
-          "name": "고용 증가세 둔화",
-          "name_en": "Slowing Job Growth",
-          "desc": "11월 미국 경제 고용 감소: 연준 추가 금리 인상 압박 완화 기대",
-          "desc_en": "US economy lost jobs in November: eases pressure for Fed rate hikes",
-          "category": "macro_data"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 40,
-          "name": "OpenAI 수익성 우려",
-          "name_en": "OpenAI Revenue Concerns",
-          "desc": "AI 수익성 및 거품 우려 부각: 기술주 및 반도체주 전반 급락 압박",
-          "desc_en": "AI payoff fears emerge: pressure on tech and semiconductor stocks",
-          "category": "ai_tech_valuation"
-        },
-        {
-          "score": 45,
-          "name": "미10년 국채금리 5.05%(-0.59%)대",
-          "name_en": "US 10-Year Yield Above 5%",
-          "desc": "미10년 국채금리 5.05%(-0.59%) 유지: 높은 수준의 할인율 부담 지속",
-          "desc_en": "US 10-year yield at 5.05% (-0.59%): persistent high discount rate burden",
-          "category": "rates_treasury"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "고용 둔화와 금리 경로",
-          "name_en": "Job Slowdown and Rate Path",
-          "desc": "고용 둔화는 금리 인하 기대 요인이나 경기 둔화 우려와 교차",
-          "desc_en": "Slowing employment fuels rate cut hopes while crossing with growth concerns",
-          "category": "macro_data"
-        }
-      ],
-      "report": {
-        "overview": "- 총점 현황: 긍정 15점 대 부정 85점으로 17일 연속 부정적 우위가 지속되는 시장 상황. - 하락 압박의 주원인: 11월 고용보고서에서 나타난 예상 밖의 고용 감소와 OpenAI 수익성 우려로 인한 기술주 및 반도체주 전반의 급락세. - 금리 및 통화 정책: 미 10년 국채금리가 5.05%(-0.59%) 수준을 유지하며 높은 할인율 부담을 가중시키는 국면. - 하단 지지 요인: 고용 증가세 둔화에 따른 연준의 추가 금리 인상 압박 완화 기대감이 상존.",
-        "positive": "- 고용 증가세 둔화: 11월 미국 경제 고용 감소세가 확인되면서 연준의 추가 금리 인상 압박이 완화될 것이라는 기대감이 형성. - 통화정책 경로 순화: 고용 지표의 냉각이 향후 기준금리 경로에 미칠 변화에 대한 긍정적 시각이 일부 유입.",
-        "negative": "- OpenAI 수익성 우려: 인공지능(AI) 산업 전반의 수익성에 대한 의구심과 거품 우려가 부각되면서 관련 기술주와 반도체주에 집중적인 급락 압박으로 작용. - 미 10년 국채금리 5.05%(-0.59%): 미 10년 국채금리가 5.05%(-0.59%) 수준을 기록하며 자산 가치 평가 시 높은 할인율 부담이 지속됨.",
-        "mixed": "- 고용 둔화와 금리 경로: 고용 둔화 자체는 연준의 금리 인하 기대를 자극하는 요인이지만 동시에 경기 침체 우려와 교차 작용하면서 시장 방향성에 혼란을 초래.",
-        "watch": "- 미 10년 국채금리 추이: 5.05%(-0.59%) 부근에서 움직이는 국채금리의 방향성이 기술주 밸류에이션에 미치는 실시간 압박 강도 확인. - 주가지수 선물 동향: 프리마켓 및 장중 지수 선물의 혼조세 속에서 매수·매도 포지셔닝의 변화 추이 관찰."
-      },
-      "report_at": "2026-12-04(금) 23:20 KST"
     }
   ],
-  "updated_at": "2026-12-06T02:50:56Z",
+  "updated_at": "2026-12-06T09:21:14Z",
   "max_entries": 10
 }
