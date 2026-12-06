@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-06-21:50",
+      "timestamp_kst": "2026-12-06(일) 21:50 KST",
+      "key_event": {
+        "name": "11월 고용보고서 부진",
+        "name_en": "November Payrolls Miss",
+        "time": "12월 5일 발표 직전 장 마감",
+        "why": "예상 밖 고용 둔화, 연준 금리 경로 변화",
+        "why_en": "unexpected slowdown in jobs, changing Fed rate path"
+      },
+      "positive_total": 0,
+      "negative_total": 100,
+      "summary": "11월 고용 둔화와 기술주 밸류에이션 부담 속 28일 연속 부정 우위 지속",
+      "summary_en": "Negative dominance continues for 28 consecutive days amid soft November payrolls and tech valuation pressure",
+      "positive_factors": [],
+      "negative_factors": [
+        {
+          "score": 60,
+          "name": "11월 고용 둔화",
+          "name_en": "November Job Growth Slowdown",
+          "desc": "실업률 4.0% 기록 및 고용 증가세 약화: 경기 둔화 우려 확대",
+          "desc_en": "Unemployment at 4.0% and weaker payroll growth: heightened growth slowdown concerns",
+          "category": "macro_data"
+        },
+        {
+          "score": 40,
+          "name": "기술주 밸류에이션 압박",
+          "name_en": "Tech Valuation Pressure",
+          "desc": "나스닥 지수 조정 국면 진입 및 주요 반도체주 하락: QQQ -2.64%, SOXX -6.59%",
+          "desc_en": "Nasdaq enters correction territory and major chip stocks decline: QQQ -2.64%, SOXX -6.59%",
+          "category": "ai_tech_valuation"
+        }
+      ],
+      "mixed_factors": [
+        {
+          "name": "12월 FOMC 금리 결정 대기",
+          "name_en": "Awaiting Dec 9 FOMC Rate Decision",
+          "desc": "12월 9일(수) 14:00 ET 금리 결정을 앞두고 정책 변화 전망 엇갈림",
+          "desc_en": "Ahead of the Dec 9 14:00 ET rate decision, expectations on policy shift remain mixed",
+          "category": "fed_policy"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-18:20",
       "timestamp_kst": "2026-12-06(일) 18:20 KST",
       "key_event": {
@@ -529,68 +572,8 @@
         "watch": "- 실시간 지표 추이 확인: 12시간 내 예정된 대형 경제 지표나 연준 일정이 없는 상태에서 미 10년 국채금리 하락세와 주가지수 선물의 변동성 흐름 확인.\n- 증시 수급 점검: AI 트레이드 집중도 문제와 기술주 중심의 매도세가 단기 반발 매수세로 이어지는지 여부 확인."
       },
       "report_at": "2026-12-05(토) 08:20 KST"
-    },
-    {
-      "id": "2026-12-05-07:00",
-      "timestamp_kst": "2026-12-05(토) 07:00 KST",
-      "key_event": {
-        "name": "11월 고용보고서 발표",
-        "name_en": "November Nonfarm Payrolls Release",
-        "time": "12월 4일(금) 08:30 ET 발표 완료",
-        "why": "예상 밖 고용 감소,연준 금리 경로 변동",
-        "why_en": "unexpected job contraction, shifting Fed rate path expectations"
-      },
-      "positive_total": 20,
-      "negative_total": 80,
-      "summary": "약한 고용 지표와 AI 기술주 차익실현 속 18일 연속 부정 우위 유지",
-      "summary_en": "Persistent negative dominance for 18 consecutive days amid weak jobs data and AI tech profit-taking",
-      "positive_factors": [
-        {
-          "score": 20,
-          "name": "미10년 국채금리 하락",
-          "name_en": "Declining 10-Year Treasury Yield",
-          "desc": "미10년 국채금리 5.02%(-1.06%) 하락: 통화정책 완화 기대감 지지",
-          "desc_en": "10-year yield drops to 5.02% (-1.06%): supporting monetary easing expectations",
-          "category": "rates_treasury"
-        }
-      ],
-      "negative_factors": [
-        {
-          "score": 45,
-          "name": "예상 밑돈 고용보고서",
-          "name_en": "Weak November Employment Report",
-          "desc": "11월 실업률 4.0% 기록: 고용시장 둔화 신호와 경기 위축 우려",
-          "desc_en": "November unemployment at 4.0%: signaling labor market deceleration and economic slowdown concerns",
-          "category": "macro_data"
-        },
-        {
-          "score": 35,
-          "name": "AI 밸류에이션 부담 가중",
-          "name_en": "Escalating AI Valuation Pressures",
-          "desc": "NVDA 정규장 -7.81% 하락 등 반도체 중심 AI 관련주 매도세 확산",
-          "desc_en": "NVDA drops 7.81% in regular session as semiconductor-led AI selloff broadens",
-          "category": "ai_tech_valuation"
-        }
-      ],
-      "mixed_factors": [
-        {
-          "name": "고용 둔화와 금리 경로 혼조",
-          "name_en": "Mixed Signals on Job Slowdown and Rate Path",
-          "desc": "고용 부진에 따른 연준 금리 인하 기대와 경기 침체 우려가 교차",
-          "desc_en": "Crosscurrents between Fed rate cut expectations from weak employment and economic recession fears",
-          "category": "macro_data"
-        }
-      ],
-      "report": {
-        "overview": "- 총점 및 판정 유지: 긍정 20점 대 부정 80점의 점수로 18일 연속 부정 우위 시황이 지속되는 국면.\n- 지수 및 투자심리 악화: 11월 고용보고서의 예상 밑돌은 부진과 AI 기술주 차익실현 매도세 확산이 겹치며 뉴욕증시 하방 압력 가중.\n- 지지 요인: 미 10년 국채금리 하락세가 통화정책 완화 기대를 지지하며 낙폭을 방어하는 흐름.",
-        "positive": "- 미10년 국채금리 하락: 미10년 국채금리가 5.02%(-1.06%)로 12월3일(목, 뉴욕) 대비 1.06% 하락하며 통화정책 완화 기대감을 지지하고 증시 하단을 방어.",
-        "negative": "- 예상 밑돈 고용보고서: 11월 실업률이 4.0%를 기록하며 고용시장 둔화 신호와 경기 위축 우려를 자극하고 투자 심리를 냉각.\n- AI 밸류에이션 부담 가중: 엔비디아(NVDA) 정규장이 7.81% 급락하는 등 반도체 중심의 AI 관련주로 매도세가 확산되며 지수 하락 주도.",
-        "mixed": "- 고용 둔화와 금리 경로 혼조: 고용 지표 부진에 따른 연준의 금리 인하 기대감이 통화정책 완화 요인으로 작용하는 동시에, 실업률 상승과 고용 둔화가 경기 침체 우려를 동시에 키우며 시장 방향성이 교차.",
-        "watch": "- 미10년 국채금리 실시간 추이: 5.02%에서 추가 하락하여 통화정책 완화 기대를 지지하는지 확인.\n- 지수 선물 움직임: 뉴욕증시 마감 후 시간외 거래에서 반도체 및 AI 기술주의 추가 매도세 진정 여부 확인."
-      },
-      "report_at": "2026-12-05(토) 07:00 KST"
     }
   ],
-  "updated_at": "2026-12-06T09:21:14Z",
+  "updated_at": "2026-12-06T12:51:03Z",
   "max_entries": 10
 }
